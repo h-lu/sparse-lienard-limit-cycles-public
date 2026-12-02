@@ -1,0 +1,43 @@
+\section{A finite portrait of one positive valley}\label{sec:portrait26}
+The ordinary returns of a single valley can be seen in a separate
+seven-term system. In dimensionless coordinates it is
+\input{tex/portrait-field.tex}
+
+The \href{Sparse-Lienard-R48-portrait-proof.pdf}{portrait supplement}
+proves that $b_+(D)=b_-(D)$ determines a unique real $\alpha\in I$.
+At this balance there is an isolated cycle in each of the six valley
+launch intervals of supplementary Table~S1 and in two smaller seed
+intervals. Their multipliers are undetermined.
+
+Figure~\ref{fig:ordinary26} follows each half separately from its
+enclosed turn. With all other coefficients fixed, every decimal $\alpha$ with at most 102 places lies on the
+$10^{-102}$ grid and excludes cycles from all six valley windows
+(supplementary Proposition~S1). The drawing rounds the other
+coefficients as well. For the polynomial with its stored 64-significand-bit inputs a separate
+bound gives $-6.424\cdot10^{-18}<N^{14}(b_+-b_-)<-6.422\cdot10^{-18}$
+throughout those windows, so its halves cannot close there.
+At corresponding fractions of the turning radius,
+\eqref{eq:envelope-bounds} bounds their plotted ordinates relative to
+the exact balanced cycles within $2.4\cdot10^{-17}h$ at mesh vertices
+and $0.00145h$ along segments, for upper launch $h$.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=.95\linewidth]{portrait26/six_cycles_print.pdf}
+\caption{Numerical half-trajectories for six degree-26 valley brackets,
+integrated from separate turn midpoints at 64-significand-bit precision.
+Existence and isolation refer to the exact balance. The multipliers are
+undetermined. Open circles mark axis hits, filled circles mark turns
+and arrows give forward time. (a) Upper crossings on the ordinate
+$\operatorname{arsinh}(10^3 y)$, with ticks in $y$.
+(b) The first three right turns on linear axes.
+(c) The fourth right arc passes the crest and returns left across the
+floor of the dashed nullcline $y=P(x)$.
+(d) The lower hits overlap in $(Nx,N^{14}y)$ and the cross marks the
+equilibrium. (e) Near the first right turn $t_1$, $\xi=(x-t_1)/d$,
+$\eta=(y-P(t_1))/(kd)$, $k=P'(t_1)$,
+$d=\eps t_1/k^2\simeq3.02\cdot10^{-527}$ and
+$kd\simeq5.28\cdot10^{-529}$. The two seed cycles are outside this portrait.}
+\label{fig:ordinary26}
+\end{figure}
+\FloatBarrier

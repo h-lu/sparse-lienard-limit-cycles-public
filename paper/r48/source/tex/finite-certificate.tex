@@ -1,0 +1,183 @@
+\section{Finite inequalities for the degree-48 construction}\label{app:finite}
+
+\subsection{The degree-10 seed}\label{subsec:finite-seed}
+Let $v$ be the unique root above one of
+\[
+ p(v)=v^{14}-9(v^{10}+v^4)-8(v^9+v^5)+1,\qquad
+ B=\frac{10(1+v^5)}{9(v^4-1)},\quad a_0=2+\frac95 B.
+\]
+Descartes' rule and the signs at zero, one and two give uniqueness
+and simplicity. At $a_0$ the minima of $q_{+,a},q_{-,a}$ occur at
+$1,v$. Substitution gives
+$9(v^4-1)[q_{-,a_0}(v)-q_{+,a_0}(1)]=-p(v)$, so their levels agree.
+For $|a-a_0|\le2^{-80}$, opposite signs of
+$10r^5+\sigma(9Br^4-5a)$ isolate the minima $\rho_+,\rho_-$ within
+$2^{-57}$ of $1,v$. There is also a minus crest in $(7/5,3/2)$ of height
+between 13 and 14. These intervals exhaust the Descartes bounds.
+One has $1.92194269<v<1.92194270$, $2<B<3$, $6<a<7$ and $-2.92<m_\sigma=q_{\sigma,a}(\rho_\sigma)<-2.90$.
+
+Use $w=y/C$, $\eps=C^{-2}$ and bars for scaled intercepts.
+Taking turns beyond the minimum in \eqref{eq:envelope-bounds} gives
+$\bar\ell_\sigma\le m_\sigma$. An inward graph with height
+$k=m_\sigma-1/C$ at infinity stays below $k$. Its loss to the axis
+is at most $\eps(32C+1)$, by integrating $r/(q_{\sigma,a}-k)$ up to
+eight and using $q_{\sigma,a}\ge r^{10}/2$ thereafter. Hence
+$m_\sigma-34/C<\bar\ell_\sigma\le m_\sigma$. Since
+$(m_+-m_-)'=-\rho_+^5-\rho_-^5<-1$ and $68/C<2^{-81}$,
+$\bar\Delta=\bar\ell_+-\bar\ell_-$ takes opposite signs at the ends
+of the box. Lemma~\ref{lem:tail-inward}(iii) gives one interior zero $a_C$.
+
+For launches $Ch$ with $h=20,21,8192$ the turn $T$ in $u=r^2/2$ has
+radius below four since $q_{\sigma,a}(4)>8192$. The upper envelope
+puts $q_{\sigma,a}(\sqrt{2T})$ in $[h-4/C,h]$ on the last rise, above
+the inner crest. At every later turn the lower action is
+$I_\sigma(t)=\int_{\rho_\sigma}^{\sqrt{2t}}q'_{\sigma,a}(r)^2\dd r/r$.
+Inverting the entire height interval and integrating the nine monomial
+products gives $I_+(T_+)-I_-(T_-)$ in
+\[
+ (-88.30,-88.29),\qquad (-88.36,-88.35),\qquad (8\,748\,236,8\,748\,237),
+\]
+respectively. To pass to the physical sign use
+$D_T=\bar\ell_\sigma^2/2-Y(T)>0$ and $Y'(t)=\eps e^{-J_i(t)}$.
+By \eqref{eq:action-errors}, at $r=\sqrt{2t}$ one has
+\[
+ |\eps J_i(t)-I_\sigma(t)|\le (3/C)(10r^9+27r^8+35r^4).
+\]
+This is less than one up to $t=128$. On $[T,T+\eps]$ the action rises
+by at most $\eps(72\cdot16^8)^2<1$. For $t\ge128$ the slope
+$q'_{\sigma,a}(v')/v'\ge6(v')^8$ on $[r/2,r]$. Its squared
+integral against $v'\dd v'$ exceeds $1.9r^{18}$, while the error is
+at most $216r^9/C$. Thus $\eps J_i(t)\ge I_\sigma(T)+t$ there.
+Integrate $Y'$ from below on $[T,T+\eps]$ and from above on
+$[T,128]$ and $[128,\infty)$. Using $2\eps|\log\eps|<1$ and
+$128\eps+\eps^2<1$ gives
+\[
+ e^{-(I_\sigma(T)+3)/\eps}\le D_T\le e^{-(I_\sigma(T)-1)/\eps}.
+\]
+Here $I_\sigma(T)\le8(72\cdot4^8)^2<2^{48}$. The lower envelope
+gives $2<-(\bar b_\sigma+\bar\ell_\sigma)/2<3$.
+Consequently the smaller action gives the larger $\bar b_\sigma-\bar\ell_\sigma$,
+with a difference exceeding $e^{-(2^{48}+3)/\eps}/6$.
+On the closed subinterval $|\bar\Delta|\le e^{-2^{52}/\eps}$,
+the three ordinary signs are therefore $+,+,-$, and the endpoint
+tail gaps still straddle zero.
+
+At the small physical launch $\beta=1/(100C)$ one has
+$|F(x)|\le11C(2\beta)^4|x|<|x|/100$ up to radius $2\beta$.
+The half-turn takes less than four time units by the angular speed
+bound $|\dot\theta|\ge0.99$, and $|\dot r|\le r/100$ on the disk
+keeps it there. The odd part is negative for $0<x\le2\beta$,
+so Lemma~\ref{lem:variational}(ii) gives the negative ordinary sign.
+This proves the two seed brackets.
+
+At the two incoming levels $k=-31/10,-8$ put
+$L_\sigma(k)=\int_0^\infty r/(q_{\sigma,a}-k)\dd r$.
+The denominator exceeds $1/8$ up to eight and $r^{10}/2$ thereafter.
+Thus $L_\sigma<257$, and the integral with the squared denominator is
+below 2049. The graph stays in $[k-257\eps,k]$. Its exact intercept
+integral gives
+\[
+ \left|\frac{G_+(Ck)-G_-(Ck)}{C\eps}-(L_-(k)-L_+(k))\right|
+ \le2\cdot257\cdot2049\,\eps<10^{-3}.
+\]
+On the entire original box, $L_--L_+$ lies in $(-0.092,-0.091)$
+and $(0.072,0.073)$ at the respective levels.
+
+\subsection{The coupled valley tests}\label{subsec:finite-lists}
+Use normalization radii $S_1=1$, $S_2=6$, $S_3=S$.
+Bisection of $E'/r$ on the intervals $(.82,.96)S_i$ and
+$(.963,1.02)S_i$ isolates six simple extrema. These exhaust the
+six sign variations of $E'$. The levels satisfy
+$0<\mu_1<M_1<\mu_2<M_2<\mu_3<M_3$. The earlier rising inverses
+$a_i$ of the floors are in $(.59,.88)S_i$.
+The exact test heights are $E(r)$ at the radii below. For the
+third line put $L_3=e_{32}S^{32}$.
+\[
+\begin{array}{c@{\quad}l}
+ i & \text{Radii }r\\ \hline
+ 1 & .33,\ .65887,\ .675314,\ 1.0000001,\ 1.163,\ 1.764,\ 2.328\\
+ 2 & 2.329,\ 3.4625,\ 4.75582,\ 5.799599,\ 6.7128,\ 8.8924,\ 11.2574\\
+ 3 & S\,(1/2,\ 2/3,\ 59/80,\ 1+2^{-16},\ 5/4,\ 25/16,\ 2)
+\end{array}
+\]
+\[
+\begin{array}{c@{\quad}l}
+ i & \text{Depths }H\\ \hline
+ 1 & 10^{-5},\ .057786,\ .12306,\ 2.53066,\ 1.4\cdot10^6\\
+ 2 & 1.66\cdot10^7,\ 7.835\cdot10^{15},\ 1.8851\cdot10^{16},\
+        2.3477\cdot10^{16},\ 1.91\cdot10^{24}\\
+ 3 & L_3(10^{-4},\ 3/500,\ 11/500,\ 7/50,\ 10^4)
+\end{array}
+\]
+The first three radii are on the inner rise below the floor. The
+fourth is on the outer rise between floor and crest levels, and the
+last three lie above that crest and below the next floor, if present.
+The finite checks compare heights and depths also across the row ends.
+Writing $E=\sum e_i r^i$, $Q=\sum q_j r^j$ gives
+\[
+ U(r)=\sum_{i,j} e_iq_j\,\frac{i(j-i+2)}{i+j-2}r^{i+j-2}.
+\]
+Equations \eqref{eq:valley-U-K} and \eqref{eq:Vo-Vi-band} give the
+two lists including all earlier offsets.
+
+For the depth tests write $h=H/L_E$, $\widetilde E(x)=E(S_i x)/L_E$
+and $\widetilde Q(x)=Q(S_i x)/L_Q$. In the three rows take
+$(L_E,L_Q)=(1,1),(e_{22}6^{22},q_{21}6^{21}),(L_3,q_{31}S^{31})$,
+using the coefficients of Table~\ref{tab:coupled}. Then
+$\int_0^\infty hx\widetilde Q/(h+\widetilde E)^2\dd x
+=H L_E J(H)/(S_i^2L_Q)$. Split at one and invert the tail.
+Its integrand is $h x^{2d-3}\widetilde Q(1/x)/
+[h x^d+x^d\widetilde E(1/x)]^2$, $d=\deg E$, evaluated by reversed
+polynomials at zero. For the seed and the valleys, complex-ball and
+real interval Simpson enclosures intersect and each has a strict sign.
+On a panel of width $\delta$ the Simpson error is bounded by
+$\delta^5\sup|f^{(4)}/4!|/120$, with total allowance $10^{-6}$.
+
+For a rational check of all fifteen final depths, set $t=x/(1+x)$ and
+$d=42$. In terms of the normalized coefficients the transformed
+density is $N/D$, where
+\[
+ D=\Big[h(1-t)^d+\sum_i\tilde e_i t^i(1-t)^{d-i}\Big]^2,\qquad
+ N=h\sum_j\tilde q_j t^{j+1}(1-t)^{2d-j-3}.
+\]
+On each dyadic panel subtract a quadratic from $N/D$ and elevate the
+residual numerator and denominator to the same Bernstein degree.
+Positive denominator coefficients make the residual a convex combination
+of the coefficient ratios. Integrate the quadratic exactly and use the
+extreme ratios to bound the remainder. At $H=.057786$, 741 panels give
+$-5.26403\cdot10^{-7}\le HJ(H)\le-5.06186\cdot10^{-7}$.
+Truncating at degree 22 instead gives $0.0024871<HJ(H)<0.0024872$: the
+higher powers of the coupled pair already affect the first valley.
+The electronic supplement gives the subdivision formulas and all fifteen
+enclosures.
+
+\subsection{The terminal inequalities}\label{subsec:finite-fold}
+Put $(w_0,w_4,w_6)=(1,\eta-1,-\eta)$ and $(q_0,q_6)=(1,c)$.
+Termwise integration for \eqref{eq:terminal48} gives
+\[
+ U_{\eta,c}(r)=42\sum_{j\in\{0,4,6\}}\sum_{h\in\{0,6\}}
+ w_j q_h\,\frac{1+h-j}{81+j+h}r^{81+j+h}.
+\]
+All decimal bounds in Section~\ref{subsec:fixed-fold} are rational.
+Monomial ranges bound $N,L$ on the $g$ interval. At a fixed $g$ face
+the trace is affine in $c$, so the two endpoints give its full bound.
+Set $T_i(g)=\Tr_{i,-1}(g)$ for $i=0,1$.
+Clearing the denominator of the calibrated trace gives
+$\mathcal P=L T_0+N(T_1-T_0)$. The nonzero coefficients of
+$\mathcal P(1+y)$ in ascending order are two positive followed by
+93 negative. Descartes' rule and the face signs give a unique simple
+root $g_*>1$. After 128 bisections, rational interval evaluation gives
+$1.02200331771<g_*<1.02200331772$ and
+$91.79<\mathcal P'(g_*)/L(g_*)<91.80$.
+
+At both ends of the resulting $\eta_*$ enclosure, bisect
+$E_\eta(z)-E_\eta(a)$ on $[1,33/32]$ for $a=4/5,9/10,19/20$.
+Affinity in $\eta$ and strict descent place every intermediate
+solution in the hull of the two brackets. Evaluate $f,U,\Tr$ there
+to obtain the flank bounds \eqref{eq:flank48}.
+At $c=-1$ one has $\Tr(33/32)>0.0008606$, and every coefficient of
+$U'(r)/r^{80}$ in powers of $r^2-(33/32)^2$ is positive throughout the
+$\eta_*$ enclosure. This proves positivity of the trace on the entire
+exterior interval. The electronic supplement's \nolinkurl{replay.sh} runs the interval
+checks, independent rational depth enclosures and the separate
+portrait calculation; its README gives the individual commands.
