@@ -2,6 +2,19 @@
 
 Haibo Lu · Shanghai Institute of Technology · [ORCID](https://orcid.org/0009-0000-2717-5968)
 
+
+## Current manuscript: R48
+
+[Paper (28 pages)](paper/r48/Sparse-Lienard-Positive-Valleys-R48.pdf) · [Portrait proof (2 pages)](paper/r48/Sparse-Lienard-R48-portrait-proof.pdf) · [Editable source and replay ZIP](paper/r48/r48-source.zip) · [Checksums](paper/r48/SHA256SUMS)
+
+For each integer $k\ge 10$, this revision constructs classical Liénard systems with exactly $k$ nonzero terms in the primitive and at least $4k-17$ simultaneous hyperbolic limit cycles. It also gives a degree-48, 18-term example with at least 58 cycles. The separate supplement explains six ordinary cycles in a degree-26, seven-term example.
+
+To replay the R48 certificate and rebuild both documents, see the [reproduction guide](paper/r48/source/README.md). The previous snapshot remains available under [v1.0.1](https://github.com/h-lu/sparse-lienard-limit-cycles-public/tree/v1.0.1).
+
+<details>
+<summary>Previous version: v1.0.1</summary>
+
+
 [Main paper](paper/main.pdf) · [Electronic supplement](paper/low-term-supplement.pdf) · [Editable sources](paper/sparse-lienard-editable-source.zip) · [Numerical replay](paper/sparse-lienard-replay.zip)
 
 ## Main result
@@ -39,3 +52,5 @@ python3 -B verify.py --certificates-only
 Use a Python environment with the dependencies listed in [`requirements-numerical.txt`](paper/source/requirements-numerical.txt). The suite verifies 15 complete reference transcripts. For the two-document build, install the [full Python requirements](paper/source/requirements.txt), pdfLaTeX, BibTeX, latexmk and Poppler, then run the commands in the [editable build guide](paper/source/EDITABLE-README.txt). The [computation guide](paper/source/COMPUTATION-README.txt) maps checks and outputs to the results they support.
 
 For citation or reproduction, use the frozen [`v1.0.1` snapshot](https://github.com/h-lu/sparse-lienard-limit-cycles-public/tree/v1.0.1). It contains the final manuscript and the matching supplement, source and replay materials.
+
+</details>

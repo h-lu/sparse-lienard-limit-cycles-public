@@ -1,0 +1,109 @@
+\subsection{Matching the two halves at a finite radius}
+Let $P_\lambda=P_*+\lambda x^{m_0}$ have leading terms $x^d+b_1x^{d-1}$,
+with $d\ge10$ even, $b_1>0$, and all other powers between $3$ and $d-2$.
+Here $3\le m_0\le d-3$ is odd and $P_*$ has no $x^{m_0}$ term.
+On a compact interval $I$ avoiding zero let $\Delta(P_\lambda)$ have
+opposite strict endpoint signs and a unique interior zero $\lambda_0$.
+
+On a compact rectangle $B\subset\mathbb R^2$ take an even and an odd polynomial
+$E_\theta=r^d+\widehat E_\theta$, $Q_\theta=r^{d-1}+\widehat Q_\theta$.
+The added powers are fixed and exceed $d$, with coefficients $C^1$ in
+$\theta$. On $I\times B$ put
+\[
+ F_R(x)=P_\lambda(x)+R^d\widehat E_\theta(x/R)
+                    +b_1R^{d-1}\widehat Q_\theta(x/R),\qquad
+ p_\sigma(r)=F_R(\sigma Rr)/R^d .
+\]
+Use $\alpha=b_1/R$, $\eps=R^{2-2d}$ and $u=r^2/2$.
+Fix $0<a_*<1$, a physical shift $s\in\mathbb R$ and a scaled
+reference depth $S_*>0$.
+
+\begin{lemma}[Three simultaneous matches]\label{lem:calibrate}
+For every $\theta\in B$ suppose $E_\theta$ rises on $(0,1)$ and
+descends on $(1,r_{\max}]$ with nonvanishing derivative on both
+branches, $E_\theta''(1)<0$, and $E_\theta(r_{\max})<-S_*$. Let
+$g(\theta)$ be its descending zero, and write $\Tr_\theta=U_\theta-U_\theta(1)$
+for \eqref{eq:action-variation} with $E_\theta,Q_\theta$.
+Suppose each component of
+$\Phi(\theta)=(Q_\theta(1),\Tr_\theta(g(\theta)))$ has opposite strict
+signs on its corresponding pair of faces of $B$. Assume $\Phi$ has a
+unique zero $\theta_*$, interior with $D\Phi(\theta_*)$ invertible.
+
+For every sufficiently large $R$, some $(\lambda_R,\theta_R)$ gives all
+three matches in Figure~\ref{fig:outer-fold}. At any such common zero
+in the box, $\lambda_R\to\lambda_0$, $\theta_R=\theta_*+O(R^{-2})$ and
+$p_\sigma=E_{\theta_*}+\sigma\alpha Q_{\theta_*}+O(R^{-2})$ in $C^1$ in
+$u$ on $[0,r_{\max}^2/2]$ and in $C^2$ off the axis. The slopes have
+uniformly bounded variation. For each fixed $1<\gamma<g(\theta_*)$,
+$F_R(\pm x)\ge c_\gamma x^d$ on $[K_0,\gamma R]$ for some
+$c_\gamma,K_0>0$ independent of $R$.
+\end{lemma}
+
+\begin{proof}
+On the whole box write $p_\sigma=\widetilde E_R+\sigma\alpha\widetilde Q_R$.
+The lower even powers of $P_\lambda$ have degree at most $d-2$, the
+lower odd ones at most $d-3$. Thus $\widetilde E_R-E_\theta$ and
+$\widetilde Q_R-Q_\theta$ are $O(R^{-2})$ in coefficients. Each
+$(2u)^{p/2}$, $p\ge3$, has integrable second derivative, giving the
+slope variation bound and the same errors in $C^1$ and in every fixed
+derivative on compact intervals off zero. On any compact $B'\subset B$
+and for $0<r_1<\min_{B'}g$, $E_\theta(r)/r^d$ has a positive minimum
+up to $r_1$ (its value at zero is one). For $1\le x\le r_1R$,
+$F_R(\pm x)=R^d E_\theta(x/R)+O(x^{d-1})$, since
+$Q_\theta(r)/r^{d-1}$ is bounded there in scaled radius.
+This gives a uniform lower bound $c x^d$ for $K_0\le x\le r_1R$.
+
+Let $\beta_a$ be the physical upper hit of the plus turn at $Ra_*$.
+On each half choose the reference $\widehat T_\sigma$ at scaled lower
+hit $-S_*$. Near the regular descending inverse of $-S_*$ the terminal
+level is the minimum on the excursion. The inward envelope
+\eqref{eq:envelope-bounds} brackets the reference on this descent,
+and $Y_\sigma'>0$ gives uniqueness. Its level is $-S_*+O(\sqrt\eps)$.
+For bounded $h$ the earlier turn $T_\sigma(h)$ at level $h/R^d$
+tends in scaled radius to $g(\theta)$, uniformly separated from the
+reference. With $X_{\sigma,*}=X_\sigma(\widehat T_\sigma)$ and
+$\mathfrak d_\sigma(h)=X_{\sigma,*}-X_\sigma(T_\sigma(h))>0$, the
+residuals for M1, M2 and M3 satisfy uniformly
+\begin{equation}\label{eq:miranda-box}
+ \mathcal R_R=\left(\oscD_R(\beta_a),\,
+ \frac{\sqrt{2X_{+,*}}-\sqrt{2X_{-,*}}}{2\alpha},\,
+ -\frac{\eps}{2\alpha}\log\frac{\mathfrak d_+(0)}{\mathfrak d_-(s)}\right)
+ =\bigl(\Delta(P_\lambda)+o(1),\,\Phi(\theta)+O(R^{-2})\bigr).
+\end{equation}
+
+Indeed, choose $0<t_1<a_*<t_0<1$. The limiting upper levels at these
+radii are uniformly separated, so the minus partner of $\beta_a$ turns
+between $Rt_1$ and $Rt_0$. Use the lower bound with $B'=B$, $r_1=t_0$.
+Along each convergent parameter sequence $F_R\to P_{\lambda'}$ in
+$C^1_{\rm loc}$ and $\beta_a\to\infty$. Lemma~\ref{lem:tail-inward}(ii)
+at the actual turns gives the first component by compactness.
+
+For the other two, write $H(p)$ for the crest height and
+$\mathcal A(p,k)=\int_{r_{\rm crest}(p)}^{z_p(k)}p'(r)^2\dd r/r$
+for the action to the descending inverse of $k$ near zero. Simple
+criticality and regular inversion give bounded derivatives through
+order three in polynomial coefficients near the compact family.
+For $J=H,\mathcal A(\cdot,0)$, taking the central difference about
+$\widetilde E_R$ gives
+\[
+ [J(p_+)-J(p_-)]/(2\alpha)=DJ(E_\theta)[Q_\theta]+O(R^{-2}+\alpha^2).
+\]
+The derivatives are the two components of $\Phi$ by \eqref{eq:moving-end}.
+The initial radii stay uniformly below the crest, which remains the
+maximum up to the reference by regularity off the axis. The upper
+envelope gives $\sqrt{2X_{\sigma,*}}=H(p_\sigma)+O(\sqrt\eps)$.
+From $T_\sigma(h)$ to the later reference the upper action is increasing
+along the regular descent, so the minimum in \eqref{eq:compact-upper}
+is at the earlier turn. Thus $-\eps\log\mathfrak d_\sigma(h)
+=\mathcal A(p_\sigma,h/R^d)+O(e_\eps)$. Moving the minus level costs
+$O(R^{-d})$, and $(e_\eps+R^{-d})/\alpha=O(R^{2-d})$. This proves
+\eqref{eq:miranda-box}.
+
+Transversality, $X_-',Y_\sigma'>0$ and regular descent give continuity
+on the closed box. The three face signs persist. Poincar\'e--Miranda
+gives a common zero, and compactness and uniqueness give convergence
+to $(\lambda_0,\theta_*)$. Since $\Phi(\theta_R)=O(R^{-2})$, local
+inversion yields the stated shape rate and hence the fixed profile
+expansion. For the last assertion take $r_1=\gamma$ and a compact
+neighborhood $B'$ of $\theta_*$ with $\min_{B'}g>\gamma$.
+\end{proof}
