@@ -23,8 +23,8 @@ $k=4L+6+j$ with $L\ge1$ and $0\le j\le3$.
 
 The all-$k$ wrapper keeps $4k-17$ labels from the stronger family. This is a
 lower bound for actual hyperbolic cycles, not a count of formal return-map
-zeros. The main-theorem proof does not assert formal verification of the
-separate degree-48 example in the manuscript archive.
+zeros. This repository contains the proof dependencies for the manuscript’s
+main theorem and its asymptotic consequence.
 
 ## Replay
 
@@ -38,7 +38,7 @@ Run this from the repository root. This uses [Lean 4.36.0](lean-toolchain),
 [a locked Lake manifest](lake-manifest.json) and a checked,
 [attributed dependency snapshot](vendor/PROVENANCE.md). The script verifies
 hashes, builds the sources, runs [the axiom audit](Audit.lean), and replays the
-421 project modules with `leanchecker`. The audit permits only Lean's
+345 project modules with `leanchecker`. The audit permits only Lean's
 `propext`, `Classical.choice` and `Quot.sound` for the project theorems.
 The initial build downloads the dependencies and their compiled Mathlib
 cache.
@@ -48,4 +48,4 @@ cache.
 The original Lean formalization and accompanying CI files are licensed
 under [Apache License 2.0](LICENSE). Vendored and downloaded dependencies
 retain their respective licenses; see [upstream attribution](vendor/PROVENANCE.md).
-This does not change the license of any manuscript or artifact under `paper/`.
+This does not change the license of the manuscript or its LaTeX sources.
