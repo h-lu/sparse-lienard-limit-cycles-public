@@ -1,0 +1,117 @@
+\subsection{From matched turns to finite returns}
+The distant fold and the comparison of gaps from a common upper hit come
+from~\cite[Proposition~3.3 and supplement, (S5.9), (S5.12)--(S5.13)]{LuDegree}.
+Here we derive the gap ratio that aligns the launches on the descent,
+bound the inward loss to identify their lower hits, and realize all
+three matches at a common finite scale $R$. Specifically,
+Lemma~\ref{lem:matched-turns} reduces the transfer of strict incoming
+signs $G_+(h_i)-G_-(k_i)$ to finite common launches
+$\beta_1<\cdots<\beta_m$ to two verifiable inputs: the calibrated
+logarithmic gap-ratio asymptotic \eqref{eq:transfer-slope} from a shared
+reference upper hit, and a uniform bound showing negligible inward
+height loss down to a large fixed radius $K$.
+
+\begin{lemma}[Transfer of incoming signs]\label{lem:matched-turns}
+Let the physical half-profiles $P_{\sigma,R}$ of a family converge in
+$C^1$ on compacts to $P_\sigma$ as $R\to\infty$, with
+$P_{\sigma,R}(0)=P'_{\sigma,R}(0)=0$. Assume $P_\sigma'(x)=O(x)$ at
+zero and $P_\sigma(x)\ge c x^d$ for $x\ge K_0$, with $d>2$ and $c>0$.
+Let $G_\sigma(h)$ be the axis intercept of the inward graph with height
+$h$ at infinity for the limiting profile $P_\sigma$, as in
+Lemma~\ref{lem:tail-inward}(iv).
+On each half of the finite field consider a regular descending branch
+of turns with physical heights $h$ in an open interval $H_\sigma$ and
+transverse axis hits. Fix $a_+=0\in H_+$ and $a_-=s\in H_-$. Use a
+common scaling of the axes and write $T_\sigma(h)$ for the scaled turn.
+
+\emph{Upper hits.} Choose a later reference turn on each half and write
+$X_{\sigma,*}$ for its value of $X=w_o(0)^2/2$. Suppose the two
+reference values agree, and the positive gaps
+$\mathfrak d_\sigma(h)=X_{\sigma,*}-X_\sigma(T_\sigma(h))$ satisfy
+$\mathfrak d_+(0)=\mathfrak d_-(s)$. For a common $\mu_R>0$ and
+constants $\nu_\sigma>0$, assume locally uniformly in $h$ that
+\begin{equation}\label{eq:transfer-slope}
+ \mu_R\log\frac{\mathfrak d_\sigma(h)}{\mathfrak d_\sigma(a_\sigma)}
+          =\nu_\sigma(h-a_\sigma)+o(1).
+\end{equation}
+
+\emph{Lower hits.} Write $y_{\sigma,R,h}(x)$ for the physical inward
+leg from the turn, with $x$ denoting distance from the axis. For $h$
+in each compact subinterval $H\subset H_\sigma$, suppose the turn
+radii tend uniformly to infinity and the loss down to each large fixed
+radius $K$ satisfies
+\[
+ \limsup_{R\to\infty}\sup_{h\in H}
+       \big(h-y_{\sigma,R,h}(K)\big)\le e_H(K),
+ \qquad e_H(K)\longrightarrow0\quad(K\to\infty).
+\]
+Then every fixed list $h_1>\cdots>h_m$ in $H_+$ with
+$k_i=s+(\nu_+/\nu_-)h_i\in H_-$ gives increasing common launches
+$\beta_1<\cdots<\beta_m$ for all sufficiently large $R$. At $\beta_i$
+the two physical turning heights are $h_i,k_i+o(1)$ and
+\[
+ \oscD_R(\beta_i)\longrightarrow G_+(h_i)-G_-(k_i).
+\]
+Each change between consecutive strict signs gives a distinct periodic orbit.
+\end{lemma}
+\begin{proof}
+Within $H_+$ and $H_-$, we fix compact height intervals containing
+closed neighborhoods of the finitely many tests $h_i$, their partners
+$k_i$, and the calibration heights $a_+=0$ and $a_-=s$ on their
+respective descending branches. Since $T_\sigma(h)$ decreases strictly
+with $h$ while $X_\sigma$ increases strictly, the gaps
+$\mathfrak d_\sigma(h)=X_{\sigma,*}-X_\sigma(T_\sigma(h))$ increase
+strictly with $h$. Fix any small $\eta>0$ such that
+$k_i-\eta,k_i+\eta\in H_-$. By \eqref{eq:transfer-slope}, the calibration $\mathfrak d_+(0)=\mathfrak d_-(s)$,
+and $k_i=s+(\nu_+/\nu_-)h_i$, we have
+$\mu_R\log\bigl(\mathfrak d_+(h_i)/\mathfrak d_-(k_i\pm\eta)\bigr) = \nu_+ h_i - \nu_-(k_i-s\pm\eta) + o(1) = \mp\nu_-\eta + o(1)$.
+Hence, for all sufficiently large $R$,
+$\mathfrak d_+(h_i)$ lies strictly between $\mathfrak d_-(k_i-\eta)$ and
+$\mathfrak d_-(k_i+\eta)$, and therefore equals $\mathfrak d_-(k_{i,R})$
+for a unique minus height $k_{i,R}\to k_i$. Subtracting these equal gaps
+from the common reference value $X_{+,*}=X_{-,*}$ gives the exact same
+upper hit, and thus a common physical launch $\beta_i$. Along the plus
+descent, decreasing heights $h_1>\cdots>h_m$ correspond to increasing
+turn radii and hence increasing launches $\beta_1<\cdots<\beta_m$.
+
+To identify the lower hits, let the actual turning height on either half
+converge to $a$ as $R\to\infty$, and let $y_a$ be the inward graph of
+the limiting profile $P_\sigma$ with $y_a(\infty)=a$. At a fixed large
+radius $K$, we start a comparison graph in the $R$-field at height
+$y_a(K)$. By compact $C^1$ convergence and the positive gap below
+$P_\sigma$ on $[0,K]$, its axis hit converges to $G_\sigma(a)$ as
+$R\to\infty$. Applying the backward contraction \eqref{eq:contraction} on
+$[0,K]$ bounds the difference between the actual axis hit and the
+comparison axis hit by the height difference at $K$, whose limit
+superior is at most $e_H(K)+|a-y_a(K)|$. Letting $K\to\infty$ establishes
+$\oscD_R(\beta_i)\to G_+(h_i)-G_-(k_i)$. Finally, the compact-strip
+argument in the proof of Lemma~\ref{lem:variational}(i) yields
+transverse returns for all intermediate launches, so continuity gives a
+zero of $\oscD_R$ in each open sign bracket, closing a distinct
+periodic orbit.
+\end{proof}
+
+To verify the lower-hit hypothesis of Lemma~\ref{lem:matched-turns}
+directly from the profile, we bound the inward drop down to radius $K$
+in two pieces. If a turn has physical radius $t$ and height
+$h=P_{\sigma,R}(t)$, with $P_{\sigma,R}(x)>h$ for $K\le x<t$, then for
+every intermediate radius $K<x_0<t$ we have
+\begin{equation}\label{eq:turn-loss}
+ 0\le h-y_{\sigma,R,h}(K)\le
+ \sqrt{t^2-x_0^2}+\int_K^{x_0}\frac{x\dd x}{P_{\sigma,R}(x)-h}.
+\end{equation}
+Indeed, $y\le h$ along the inward leg, and between $x_0$ and $t$ the
+inward equation gives $((h-y)^2)'=2(h-y)x/(y-P_{\sigma,R})\ge-2x$,
+which yields the square-root term; on $[K,x_0]$, integrating
+$y'=x/(P_{\sigma,R}-y)\le x/(P_{\sigma,R}-h)$ gives the integral term.
+
+To verify the upper-hit hypothesis \eqref{eq:transfer-slope}, we need an
+estimate for the ratio of two gaps from a shared reference turn that is
+sharp enough to resolve bounded physical height changes. At scales
+$(R,R^d)$ with $\eps=R^{2-2d}$, a bounded physical height change is
+$O(R^{-d})$ on the fold scale, which is smaller than the
+$O(\sqrt\eps)=O(R^{1-d})$ error of a single action estimate (since
+$R^d\sqrt\eps=R$). Taking the ratio of two upper-hit gaps from the same
+reference turn cancels the common crest action and reduces the
+logarithmic error to $O(1)$ before dividing by $\eps^{-1}$, as
+established in the next lemma.

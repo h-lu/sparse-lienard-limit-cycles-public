@@ -1,0 +1,93 @@
+\subsection{Counting the cycles and the powers}\label{subsec:general-count}\label{subsec:fold-data}
+We now assemble the full cycle count from the prepared valley blocks and
+the closing fold. In Corollary~\ref{cor:prepared-count}, the additive
+constant $10$ accounts for two ordinary seed brackets, four additional
+incoming sign changes (two from the seed pair and two from a deep
+negative test), two flank brackets across the fold crest, and the two
+simple marked orbits closed by M1 and M2. A single perturbation of an
+existing odd coefficient then turns every bracket into a hyperbolic
+limit cycle.
+\begin{corollary}[Counting cycles on the prepared support]\label{cor:prepared-count}
+Take a seed and a pair $E,Q$ as in Section~\ref{subsec:valley-rates},
+with $d=\deg E\ge10$ and leading sign $\omega$ of $Q$. On finite
+increasing height and depth lists, let the strict signs of $V_o,V_i,J$
+each run from $+$ to $\omega$, with $N_o,N_+,N_-$ changes respectively.
+Fix a set of new powers above $d$. Suppose that for each shift and
+finite list of strict incoming tests at balance, the normalized
+preparation admits a fold with nonzero coefficients on this support
+realizing the ordered returns of Lemma~\ref{lem:after-match},
+including the old ordinary brackets.
+Then the prepared and new powers together support at least
+$N_o+N_++N_-+10$ simultaneous hyperbolic cycles on a nonempty open set.
+\end{corollary}
+\begin{proof}
+We choose one sufficiently large scale $A$ in \eqref{eq:prepared-poly}
+for all three test lists and balance the tail difference at
+$\lambda=\lambda_A$. The two bounded seed brackets and the $N_o$ valley
+ordinary brackets persist on a closed interval around $\lambda_A$
+avoiding zero, with opposite strict endpoint signs of $\Delta$; if
+any two consecutive brackets share an endpoint, we shrink them slightly
+to separate their endpoints while preserving their strict signs. If
+$\omega=-1$, applying the symmetry $(x,y,t)\mapsto(-x,y,-t)$ exchanges
+$G_+$ and $G_-$ and therefore negates $G_+-G_-$, making the highest odd
+coefficient positive. Next, if $c x^d$ is the leading even term,
+rescaling both axes by $\rho=c^{1/(d-1)}$ makes the even part monic and
+scales all physical heights by $\rho$. We use the resulting coefficient
+of $x^{m_0}$ as the parameter $\lambda$.
+
+Before rescaling, the fixed seed heights $h_2^s<h_1^s<0$ lie strictly
+between $-A^{d_0}H_{\min}$ and $A^{d_0}h_{\min}$ for all large $A$,
+where $H_{\min},h_{\min}>0$ are the least valley depth and least positive
+valley height, respectively. Reorienting by $\omega$ multiplies every
+incoming sign by $\omega$. Thus, in decreasing physical height, we read
+the positive-height list backward, followed by the seed pair
+$(-\omega,\omega)$, and then the negative depths in increasing order. We
+fix a shift $s>0$ small enough to preserve all strict signs in
+$G_+(h)-G_-(h+s)$ along this list, and then fix one deeper height $h$
+where $|G_+(h)-h|<s/4$ and $|G_-(h+s)-(h+s)|<s/4$ by
+Lemma~\ref{lem:tail-inward}(iv), so that $G_+(h)-G_-(h+s)<-s/2<0$.
+
+In a matched field realizing these data via the assumed fold, the signs
+of $\oscD$ from $\beta_{\rm refl}$ to $\beta_{\rm ext}$ are
+\[
+ +,\quad\underbrace{(+,\ldots,\omega)}_{N_+\ {\rm changes}},\quad
+ (-\omega,\omega),\quad\underbrace{(\omega,\ldots,+)}_{N_-\ {\rm changes}},
+ \quad -,+ .
+\]
+Entering and crossing the seed pair $(-\omega,\omega)$ from the
+preceding sign $\omega$ forms the triple $(\omega,-\omega,\omega)$---that
+is, $+,-,+$ when $\omega=1$ and $-,+,-$ when $\omega=-1$---contributing
+two sign changes in either case, and the deep negative test between the
+positive depth end and $\beta_{\rm ext}$ contributes two more. Counting the ordinary brackets, the transferred incoming brackets,
+the two flank brackets, and the two simple marked orbits lying outside
+all brackets gives $(2+N_o)+(N_++N_-+4)+2+2=N_o+N_++N_-+10$ disjoint
+returns. After separating any shared strict endpoints, we apply
+Lemma~\ref{lem:hyperbolicity} once to the existing $x^{m_0}$ coefficient
+to obtain at least $N_o+N_++N_-+10$ distinct hyperbolic cycles. Because
+every coefficient on the support stays nonzero on a sufficiently small
+open neighborhood where all these hyperbolic cycles persist, undoing the
+normalization multiplies the coefficient of $x^p$ by $\omega^p\rho^{p-1}$
+(an invertible diagonal map), preserving return multipliers when
+$\omega=1$ and reversing time---which replaces return multipliers by their
+reciprocals---when $\omega=-1$; in either case hyperbolicity is preserved
+on a nonempty open coefficient set.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+Fix $L\ge1$, $j\in\{0,1,2,3\}$, a sufficiently large odd integer $n_0$,
+and the seed scale from Lemma~\ref{lem:compact-seed}. We choose the
+prefix scales and then the $L$ valley scales via
+Lemma~\ref{lem:inductive-valleys}. The normalized primitive then
+satisfies the hypotheses of Proposition~\ref{prop:fold-closure}, which
+supplies the closing fold required in Corollary~\ref{cor:prepared-count}.
+With $m_0=129n_0$, the count from Corollary~\ref{cor:prepared-count} is
+\[
+ (2+6L+j)+(10L+2j+4)+2+2=16L+10+3j .
+\]
+This gives the claimed number of simultaneous hyperbolic limit cycles. In \eqref{eq:support-general}, the
+last prefix power is at most $d_0+5$, the first new odd valley power is
+$d_0+2j+D-1$, and each valley ends at $d_{i+1}-1$ and $d_{i+1}$, while
+the final three fold powers exceed $d_L$. Hence all $3+j+4L+3=k$
+powers are distinct and strictly greater than $1$. Since
+$16L+10+3j=4k-14-j$ and $0\le j\le3$, \eqref{eq:main-bound} follows.
+\end{proof}

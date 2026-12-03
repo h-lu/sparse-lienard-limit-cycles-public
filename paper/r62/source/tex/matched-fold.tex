@@ -1,0 +1,117 @@
+Assuming the three matching conditions M1--M3 together with the uniform
+profile expansion and radial lower barrier supplied by
+Lemma~\ref{lem:calibrate}, the next lemma combines the gap-ratio
+estimate (Lemma~\ref{lem:deficit-ratio}), the incoming transfer criterion
+(Lemma~\ref{lem:matched-turns}), the flank comparison across the crest
+(Lemma~\ref{lem:common-crest}), and an exterior depth comparison down to
+$-S_*$ to assemble the complete ordered sequence of finite-launch
+brackets, transferred incoming signs, and simple marked orbits shown in
+Figure~\ref{fig:outer-fold}.
+
+\begin{lemma}[Returns after the three matches]\label{lem:after-match}
+Use scales $(R,R^d)$, $d\ge10$, $\eps=R^{2-2d}$ and $\alpha=b_1/R$ with
+fixed $b_1>0$. Let $F_R\to P$ in $C^1_{\rm loc}$ for a fixed prepared
+primitive $P$ with $P(0)=P'(0)=0$ and $P(\pm x)\ge cx^d$ for large $x$.
+At the matches suppose the scaled profiles $p_\sigma(r)=F_R(\sigma Rr)/R^d$
+satisfy Lemma~\ref{lem:common-crest} with fixed polynomials $E,Q$,
+$\delta=\alpha$, regular descending zero $g$ and descending inverse $z$.
+Assume $F_R(0)=F_R'(0)=0$. Fix $1<\gamma<g$ sufficiently close to $g$
+and constants $K_0,c_\gamma>0$ independent of $R$. For all sufficiently
+large $R$ assume $F_R(\pm x)\ge c_\gamma x^d$ on $[K_0,\gamma R]$.
+
+Let $0<s_0<S_*$ lie within the regular descent in the sense that
+$g<z(-s_0)<z(-S_*)<\sqrt{2T_{\max}}$, and suppose
+$\Tr(z(-v))>0$ on $[s_0,S_*]$.
+Assume the ascent mark at $a_*$ closes (M1) and the reference upper
+hits at scaled lower hit $-S_*$ agree (M2). For a fixed physical shift
+$s$, assume the $X$-gaps from this reference to the descending turns
+at physical heights $0,s$ satisfy $\mathfrak d_+(0)=\mathfrak d_-(s)$ (M3).
+For $0<a_0<a_1<a_*<1$ set $z_i=z(E(a_i))$. Assume $U(a_*)\ne0$ and
+that the two flank values in \eqref{eq:crest-splitting},
+$U(a_i)$ and $U(a_i)-f_e(a_i)\Tr(z_i)/f_e(z_i)$, are both positive
+for $i=0$ and both negative for $i=1$.
+Fix any finite collection of bounded ordinary brackets of $P$ and heights
+$h_1>\cdots>h_m$ ($m\ge1$) with $G_+(h_i)\ne G_-(h_i+s)$.
+For all sufficiently large $R$, the ordinary brackets persist and are
+followed, in increasing launch order, by an ascent $(-,+)$ bracket, the
+simple mark at $a_*$, a descent $(-,+)$ bracket ending at $\beta_{\rm refl}$,
+the tests of signs $\sgn[G_+(h_i)-G_-(h_i+s)]$ in the given order, a
+positive exterior test at $s_0$, and a simple enclosing mark at $S_*$
+(Figure~\ref{fig:outer-fold}).
+\end{lemma}
+
+\begin{proof}
+We divide the proof into four steps: first we verify the logarithmic
+gap-ratio asymptotic \eqref{eq:transfer-slope} via
+Lemma~\ref{lem:deficit-ratio}, next we bound the inward height loss and
+transfer the incoming signs via Lemma~\ref{lem:matched-turns}, then we
+recover the old ordinary brackets and the flank signs across the crest,
+and finally we establish the exterior test at $s_0$, the simplicity of
+the reference mark at $S_*$, and the launch order.
+
+\medskip
+\noindent\textbf{Step 1: Upper-hit gap ratio on the descent.}
+Write $T_\sigma(h)$ for the turn near $g^2/2$ at scaled level $h/R^d$,
+and $\widehat T_\sigma(v)$ for the reference turn at scaled lower hit
+$-v$. For $s_0\le v\le S_*$, the inward envelope bound
+\eqref{eq:envelope-bounds} and $Y_\sigma'>0$ place
+$\sqrt{2\widehat T_\sigma(v)}$ uniformly near $z(-v)$, with turning
+level $-v+O(\sqrt\eps)$. All upper hits from the descent near $g$ down
+to the reference turn converge to $E(1)>0$. Moreover, the descent from
+the neighborhood of $g$ to the reference turn is regular, with uniformly
+bounded slope derivative and a fixed separation of turns. At any bounded
+physical height $h$, the fixed profile expansion gives
+$\sqrt{2T_\sigma(h)}=g+O(R^{-1})$ and
+$\phi_\sigma'(T_\sigma(h))=f_e(g)+O(R^{-1})$. Changing variable to
+$\kappa=\phi_\sigma(u)$ in Lemma~\ref{lem:deficit-ratio}, we obtain
+locally uniformly in $h,h_0$
+\begin{equation}\label{eq:physical-deficit}
+ \eps R^d\log\frac{\mathfrak d_\sigma(h)}{\mathfrak d_\sigma(h_0)}
+ =-f_e(g)(h-h_0)+O(R^{-1}+R^{2-d}).
+\end{equation}
+Thus both halves satisfy \eqref{eq:transfer-slope} with common slope
+$\nu_+=\nu_-=-f_e(g)>0$ and $\mu_R=\eps R^d=R^{2-d}$.
+
+\medskip
+\noindent\textbf{Step 2: Inward loss bound and transfer of the incoming signs.}
+For a physical turn of radius $t$ at bounded height $h$, the regular
+descent gives $F_R(\sigma x)-h\ge c R^{d-1}(t-x)$ on $[\gamma R,t]$,
+while on $[K,\gamma R]$ the assumed barrier gives
+$F_R(\sigma x)-h\ge c' x^d$ for any sufficiently large fixed $K$.
+Applying \eqref{eq:turn-loss} with $x_0=t-R^{-d}$, the terminal layer
+$[x_0,t]$, the descent to $\gamma R$, and the remaining strip
+$[K,\gamma R]$ together bound the inward loss down to $K$ by
+\[
+ O(R^{(1-d)/2})+O(R^{2-d}\log R)+O(K^{2-d}).
+\]
+Take $H_+=H_-=(-H_0,H_0)$ with $H_0=2+|s|+\max_i|h_i|$. Regular descent
+supplies the turns uniformly on compact subintervals of $H_\sigma$, and
+$[-H_0+1,H_0-1]$ contains all tests, calibration heights, and partner
+neighborhoods. Since $P$ is a polynomial with $P'(0)=0$, the limiting
+half-profiles satisfy $P_\sigma'(x)=O(x)$ at zero. Letting $R\to\infty$
+and then $K\to\infty$ verifies the lower-hit hypothesis of
+Lemma~\ref{lem:matched-turns}. Combining M2, M3, and
+\eqref{eq:physical-deficit}, Lemma~\ref{lem:matched-turns} now delivers
+the stated signs at increasing common launches $\beta_1<\cdots<\beta_m$,
+with physical turning heights $h_i$ and $h_i+s+o(1)$.
+
+\medskip
+\noindent\textbf{Step 3: Persistence of ordinary brackets and flank signs across the crest.}
+By compact $C^1$ convergence $F_R\to P$, all old bounded ordinary
+brackets of $P$ persist for sufficiently large $R$. The launch at
+$R a_0$ divided by $R^d$ converges to $E(a_0)>0$ and therefore lies beyond
+all bounded tests. Using M1 and M2, Lemma~\ref{lem:common-crest}(ii)
+gives the strict signs $-,+$ at $a_0,a_1$ and $-,+$ at $z_1,z_0$, with
+a simple marked orbit at $a_*$. The launch corresponding to $z_0$ is
+$\beta_{\rm refl}$.
+
+\medskip
+\noindent\textbf{Step 4: Exterior test at $s_0$, reference mark at $S_*$, and launch order.}
+\input{tex/outer-depth-comparison.tex}
+
+Finally, the plus-side turns for the transferred list $h_1,\ldots,h_m$
+tend in scaled radius to $g$, which lies strictly between $z_0$ and
+$z(-s_0)$, while the enclosing reference mark tends to $z(-S_*)$. Since
+$X_+$ increases strictly with the turn radius, the launches appear in the
+asserted order.
+\end{proof}

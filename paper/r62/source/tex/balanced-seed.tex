@@ -1,0 +1,150 @@
+For trinomials, Chen et al.\ compare actions above equal-depth minima
+\cite[Lemma~3.2, (3.14)--(3.17)]{CJLZ}. For our construction, the seed
+must do two additional jobs: it must balance the two limiting lower
+hits $\ell_+$ and $\ell_-$ at an interior parameter value, and it must
+yield opposite incoming signs at two fixed negative heights without
+losing two disjoint ordinary sign brackets. The next lemma constructs
+such a trinomial seed.
+\begin{lemma}[A balanced trinomial seed]\label{lem:compact-seed}
+For every sufficiently large odd $m=m_0$, $d=d_0=2m$, there are $b>0$
+and a compact interval $I_\lambda\subset(-\infty,0)$ such that
+$P_\lambda=x^d+bx^{d-1}+\lambda x^m$ has a unique tail balance
+$\Delta(P_{\lambda_0})=0$ in its interior, with opposite strict endpoint
+signs. Two disjoint bounded ordinary sign brackets persist throughout
+$I_\lambda$. At balance there are fixed heights $h_2^{s}<h_1^{s}<0$
+where $G_+-G_-$ has signs $-,+$ in the order $h_1^{s},h_2^{s}$.
+\end{lemma}
+\begin{proof}
+We divide the proof into four steps: first we construct equal-depth
+trinomial profiles, then we verify the action and curvature inequalities
+\eqref{eq:seed-tests}, next we pass to large amplitude to balance the
+limiting lower hits and obtain the ordinary brackets, and finally we
+verify the negative-height incoming signs and rescale to physical
+coordinates.
+
+\medskip
+\noindent\textbf{Step 1: Equal-depth trinomial profiles.}
+We begin with the scaled profiles $q_\pm=r^{2m}\pm(b_0r^{2m-1}-a_0r^m)$
+and impose equal minimum values at $\rho_+=1$ and $\rho_-=v>1$. Solving
+the two critical-point equations $q_+'(1)=0$ and $q_-'(v)=0$ yields
+\[
+ b_0=\frac{2m(v^m+1)}{(2m-1)(v^{m-1}-1)},\qquad
+ a_0=2+(2-1/m)b_0 .
+\]
+Substituting these expressions into the equal-level condition
+$q_-(v)=q_+(1)$ gives
+\begin{equation}\label{eq:seed-v-poly}
+ v^{3m-1}-(2m-1)(v^{2m}+v^{m-1})-2(m-1)(v^{2m-1}+v^m)+1=0 .
+\end{equation}
+The polynomial in \eqref{eq:seed-v-poly} has two coefficient sign
+changes, and its values at $0,1,\infty$ have signs $+,-,+$, so it
+admits a unique root $v>1$. From the reduced derivatives
+$q_\pm'/r^{m-1}=2mr^m\pm[(2m-1)b_0r^{m-1}-ma_0]$, we see that $q_+$ has a
+single minimum on $r>0$, while $q_-$ has one inner maximum of height
+$H_b>0$ before its minimum: indeed, the reduced derivative $q_-'/r^{m-1}$ first
+decreases and then increases, and the common minimum value is
+$q_-(v)=q_+(1)=\mu_0=-1-(1-1/m)b_0<0$.
+
+\medskip
+\noindent\textbf{Step 2: Action and curvature inequalities.}
+For $h>H_b$, let $t_\sigma(h)>\rho_\sigma$ be the outer inverse of
+$q_\sigma(r)=h$, and define the rising action
+$S_\sigma(h)=\int_{\rho_\sigma}^{t_\sigma(h)}(q_\sigma')^2\dd r/r$. We
+compare the actions at height $h_1=2m$ for the ordinary returns and the
+curvatures at the two minima for the incoming signs just below $\mu_0$.
+Specifically, we verify the three inequalities
+\begin{equation}\label{eq:seed-tests}
+ h_1>H_b,\qquad S_+(h_1)<S_-(h_1),\qquad q_-''(v)>v^2q_+''(1).
+\end{equation}
+Set $t=r^m$ and $T=v^m$. Substituting $T=my$ into \eqref{eq:seed-v-poly}
+and dividing by $m^3$ yields $y^3-4y^2+O(m^{-1}\log m)$ locally
+uniformly for $y>0$. Bracketing the simple root at $4$ gives $T/m\to4$
+and hence $v\to1$; from the formula for $b_0$, we obtain
+$m(b_0/v-1)\to1$. At $t=my$, writing $b_0/r=(b_0/v)(T/t)^{1/m}$ gives
+$m(b_0/r-1)\to1-\log(y/4)$ in $C^2_{\rm loc}(0,\infty)$. Since
+$q_-/m=my^2(1-b_0/r)+a_0y$, it follows that
+\[
+ m^{-1}q_-((my)^{1/m})\longrightarrow
+ \Phi(y)=y^2(\log(y/4)-1)+4y\quad\text{in } C^2_{\rm loc}(0,\infty).
+\]
+Its derivative $\Phi'(y)=2y\log(y/4)-y+4$ has exactly two simple zeros,
+$y_b<4$ and $4$. Since $\Phi'(2)=2-4\log2<0$, we have $y_b<2$, and
+therefore $H_b/m\to\Phi(y_b)=2y_b-y_b^2/2<2$, proving $h_1>H_b$ for all
+sufficiently large $m$.
+
+In the variable $t=r^m$, the action becomes
+$m\int t^{1-2/m}(\partial_t q_\sigma)^2\dd t$. Setting $t=\sqrt m\,w$,
+we have $q_+/m\to2w^2$ for $w>0$. On the integration range
+$1\le t\le(1+o(1))\sqrt m$, we have $t^{-2/m}\le1$ and the
+$w$-derivative of $q_+/m$ is bounded directly from the trinomial, so
+$S_+(2m)/m^3\to\int_0^1 w(4w)^2\dd w=4$. For the minus branch, the
+rescaled limit is $\int_4^{b_*}y\Phi'(y)^2\dd y$, where $\Phi(b_*)=2$;
+since $\Phi(4)=0$ and $\Phi(8)>2$, we have $4<b_*<8$. By the Cauchy--Schwarz inequality,
+$\int_4^{b_*}y\Phi'(y)^2\dd y \ge \bigl(\int_4^{b_*}\Phi'(y)\dd y\bigr)^2 / \int_4^{b_*}y^{-1}\dd y = 4/\log(b_*/4) > 4$,
+since $b_*/4<2<e$. Finally, direct differentiation gives
+$q_+''(1)=2m^2+(2m-1)(m-1)b_0\sim4m^2$, whereas $\Phi''(4)=1$ and the
+change of variable $y=r^m/m$ at the critical point give
+$q_-''(v)\sim16m^3$. This proves all three inequalities in
+\eqref{eq:seed-tests}. Moreover, as $h\to\infty$, we have
+$t_\sigma(h)=h^{1/d}-\sigma b_0/d+o(1)$, so termwise integration gives
+$S_+(h)-S_-(h)\sim 2b_0d\,h^{(2d-3)/d}/(2d-3)>0$. We fix $h_2>h_1$
+large enough that $S_+(h_2)>S_-(h_2)$.
+
+\medskip
+\noindent\textbf{Step 3: Large-amplitude balance and ordinary return signs.}
+Now we vary $a$ near $a_0$ in the profiles $q_{\sigma,a}$ and multiply
+the primitive by a large amplitude $C\to\infty$. Writing
+$m_\sigma(a)=\min q_{\sigma,a}$, we claim that $\ell_\sigma/C\to m_\sigma(a)$
+uniformly near $a_0$. For the upper bound, we take a fixed scaled launch
+above all earlier maxima and apply \eqref{eq:envelope-bounds} at the
+axis with $\eps=C^{-2}$. For the lower bound, we start the scaled inward
+graph at $m_\sigma(a)-\eta$; until it gains $\eta/2$, its increase is
+at most
+$C^{-2}\int_0^\infty r/(q_{\sigma,a}-m_\sigma(a)+\eta/2)\dd r=O_\eta(C^{-2})$,
+so it remains below all turns. At $a=a_0$, we have
+$(m_+-m_-)'(a_0)=-1-v^m<0$. By Lemma~\ref{lem:tail-inward}, the physical
+gap $\Delta$ has a unique zero $a_C\to a_0$, with common limiting
+intercept $\ell_C$. On any compact interval of turns beyond all
+preceding extrema, the suffix minimum is flat up to $\rho_\sigma(a_C)$
+and then follows the rise, so its action increases strictly. By the
+upper envelope bound, the actual turn from launch $Ch_i$ lies at radius
+$t_\sigma(h_i)+o(1)$. Since the polynomial profiles share a coercive,
+increasing tail and bounded slope variation on compacts in $u$, and
+since $\ell_C/C\to\mu_0<0$, formula \eqref{eq:ord-rate} gives
+\begin{equation}\label{eq:seed-drop-rate}
+ -C^{-2}\log[b_{\sigma,C}(Ch_i)-\ell_C]\longrightarrow S_\sigma(h_i).
+\end{equation}
+Subtracting the two positive gaps at balance yields ordinary signs $+,-$
+at $Ch_1$ and $Ch_2$ for all sufficiently large $C$.
+
+\medskip
+\noindent\textbf{Step 4: Negative-height incoming signs and physical rescaling.}
+For $k<\mu_0$, the inward leg with limit $Ck$ at infinity remains
+within $C^{-1}\int_0^\infty r/(q_{\sigma,a_C}-k)\dd r=O(C^{-1})$ of $Ck$.
+Hence
+\[
+ C[G_{+,C}(Ck)-G_{-,C}(Ck)]\longrightarrow
+ D(k)=\int_0^\infty\big[(q_--k)^{-1}-(q_+-k)^{-1}\big]r\dd r .
+\]
+As $k\uparrow\mu_0$, multiplying each integral by $\sqrt{\mu_0-k}$
+yields the limit $\pi\sqrt{2}\,\rho_\sigma/\sqrt{q_\sigma''(\rho_\sigma)}$
+by quadratic rescaling at its unique minimum. By the third inequality in
+\eqref{eq:seed-tests}, we therefore have $D(k_1)<0$ for a fixed $k_1<\mu_0$
+sufficiently close to $\mu_0$. On the other hand, substituting
+$r=K^{1/d}t$ gives
+$K^{1-1/d}D(-K)\to2b_0\int_0^\infty t^d/(1+t^d)^2\dd t>0$, so $D(k_2)>0$
+at some fixed $k_2<k_1$. Fix one $C$ large enough to realize all four
+strict signs. Near the origin, the odd part of the primitive is negative
+on the positive ray and $F(x)=o(x)$, so the
+\hyperref[rem:small-launch]{small-launch comparison} gives $\oscD<0$.
+Splitting the strict middle test $Ch_1$ into two nearby launches yields
+two disjoint ordinary sign brackets, which persist on a closed interval
+around $a_C$. Finally, in physical coordinates $(X,Y)$ the primitive is
+$Cq_a(X)=C(X^d+b_0X^{d-1}-aX^m)$. Putting $\rho=C^{1/(d-1)}$ and
+$(x,y)=\rho(X,Y)$ preserves $\dot y=-x$ and transforms the primitive into
+$\rho Cq_a(x/\rho)=x^d+b_0\rho x^{d-1}-a\rho^{d-m}x^m$. Thus
+$b=b_0 C^{1/(d-1)}$, $\lambda=-a C^{(d-m)/(d-1)}$, and the physical
+heights $Ck_i$ become $h_i^s=\rho Ck_i=C^{d/(d-1)}k_i$. Since $m<d$,
+Lemma~\ref{lem:tail-inward}(iii) supplies the opposite strict endpoint
+signs of $\Delta(P_\lambda)$ on the resulting interval $I_\lambda$.
+\end{proof}

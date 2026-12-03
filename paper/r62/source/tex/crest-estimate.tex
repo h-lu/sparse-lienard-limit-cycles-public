@@ -1,0 +1,136 @@
+\subsection{Comparing the returns on either side of the crest}
+Let the limiting even fold profile $E$ rise to a simple crest at $r=1$
+and descend through zero at $g>1$. On the ascent, the upper hit reads
+the turning height to leading order, whereas beyond the crest all upper
+hits approach $E(1)$, and their gaps from a later reference hit
+distinguish turns on the descent (Figure~\ref{fig:outer-fold}).
+Lemma~\ref{lem:common-crest} provides the flank comparison across the
+crest: part~(i) expresses the logarithmic upper-hit deficit on the
+descent in terms of the action from the crest to the turn, and part~(ii)
+assumes matching reference upper hits (supplied by M2) and pairs turns of equal upper hit on the two half-profiles, showing how closing the ascent mark
+at $a_*$ (supplied by M1) determines the strict signs of $\oscD$ at the
+flank launches identified by right turn radii $a_i,z_i$ and makes the mark at $a_*$ simple whenever
+$U(a_*)\ne0$.
+
+\begin{lemma}[Returns across a crest]\label{lem:common-crest}
+Write $p_\sigma(r)=\phi_\sigma(r^2/2)$.
+On a fixed $u$-interval $[0,T_{\max}]$ suppose that
+$\phi_\sigma(u)=E(r)+\sigma\delta Q(r)+o(\delta)$ in $C^1$,
+$\operatorname{Var}\phi_\sigma'$ is bounded and $e_\eps=o(\delta)$,
+$\delta\downarrow0$. Assume $C^2$ convergence off the axis, $E(0)=Q(0)=0$,
+$f_e(0)=0$ for $f_e=E'/r$, and $E'$ is nonzero off the axis and crest.
+Use finite turns with transverse hits, and reference turns
+$T_{b,\sigma}\to t_b^2/2$ with $g<t_b<\sqrt{2T_{\max}}$.
+
+\textup{(i)} On a compact regular descent before the reference turn,
+$-\eps\log[X_\sigma(T_{b,\sigma})-X_\sigma(T)]$ equals
+$\int_{r_{\rm crest,\sigma}}^{\sqrt{2T}}(p_\sigma')^2\dd r/r+O(e_\eps)$,
+regardless of whether the reference hits agree.
+
+\textup{(ii)} If the two reference upper hits agree, let $t,t_-(t)$
+be the radii of earlier turns with equal upper hits, so their
+$u$-coordinates are $t^2/2,t_-^2/2$. For $0<t<g$ put $a=t$ on the ascent,
+and take $a\le1$ with $E(a)=E(t)$ on the descent. At the paired turns set
+\[
+ Y_\Delta=Y_+(t^2/2)-Y_-(t_-^2/2),\quad
+ \mathcal L=e^{-J_{i,+}},\quad \mathcal N=e^{J_{o,+}-J_{o,-}-J_{i,-}}.
+\]
+Then $Y_\Delta'=\eps t(\mathcal L-\mathcal N)$. The scaled costs
+$-\eps\log\mathcal L,-\eps\log\mathcal N$ both converge to
+$W(t)=\int_0^a f_e^2r\dd r$ uniformly on compact subsets of $(0,g)$,
+including the crest. On compact regular branches,
+\begin{equation}\label{eq:crest-splitting}
+ \frac{\eps}{2\delta}\log(\mathcal N/\mathcal L)\longrightarrow
+ \begin{cases}U(t),&0<t<1,\\
+ U(a)-f_e(a)\Tr(t)/f_e(t),&1<t<g,\end{cases}
+ \qquad \Tr(t)=U(t)-U(1).
+\end{equation}
+If $Y_\Delta(a_*)=0$ on the ascent, $0<a_i<a_*<1$, and
+$z_i>1$ satisfies $E(z_i)=E(a_i)$, then the signs of $\oscD$ at the
+launches for $a_i,z_i$ are respectively the negative and the positive
+of the corresponding nonzero expressions in \eqref{eq:crest-splitting}.
+The mark at $a_*$ is simple if $U(a_*)\ne0$.
+\end{lemma}
+\begin{proof}
+\textup{(i)} Off a small fixed initial interval, $C^2$ convergence
+preserves the simple crest and both monotone branches, while the
+initial profile heights remain strictly below the crest. Hence the
+suffix maximum $m_T$ tracks the descent from the crest to the turn
+$T$, with strictly increasing upper action. Equation
+\eqref{eq:compact-upper} therefore proves~(i). More generally, the upper
+action $\mathcal O$ converges uniformly to zero on the ascent and to
+$\int_1^t f_e^2 r\dd r$ on the descent: indeed, the profiles and their
+suffix extrema converge uniformly, and integration by parts against the
+uniformly bounded-variation slopes yields convergence of the actions.
+Likewise, the limiting lower action for $0<t<g$ is $W(t)$.
+
+\textup{(ii)} Because $X_-'>0$ and the two reference upper hits agree,
+a matched upper hit determines a unique partner radius $t_-(t)$. A
+regular ascent turn is identified by its limiting upper height, which is
+strictly below the crest, while a regular descent turn is identified by
+its positive, strictly increasing limiting deficit cost from
+\eqref{eq:compact-upper}. For compact test ranges in $(0,g)$, the
+partner $t_-(t)$ remains strictly before a fixed radius in $(g,t_b)$
+because turns beyond that radius carry a strictly larger deficit cost.
+At the crest, only the limiting radius $1$ has both the crest height and
+zero deficit cost. This proves that $t_--t\to0$ uniformly on compact
+subsets of $(0,g)$. Differentiating the upper-hit equality
+$X_+(t^2/2)=X_-(t_-^2/2)$ with respect to $t$ gives
+$t_- t_-'=t X_+'(t^2/2)/X_-'(t_-^2/2)$, and substituting into
+$Y_\Delta' = t Y_+'(t^2/2) - t_- t_-' Y_-'(t_-^2/2)$ yields the stated
+formula $Y_\Delta'=\eps t(\mathcal L-\mathcal N)$ via
+\eqref{eq:turn-derivs}. By \eqref{eq:action-errors}, the logarithmic
+costs $-\eps\log\mathcal L$ and $-\eps\log\mathcal N$ equal
+$\mathcal I_+$ and $\mathcal I_-+\mathcal O_+-\mathcal O_-$ up to
+$O(\sqrt\eps)$, where $\mathcal I_\sigma$ and $\mathcal O_\sigma$ denote
+the lower and upper envelope actions at the paired turns. Both costs
+therefore converge uniformly to $W(t)$ on compact subsets of $(0,g)$,
+including across the crest.
+
+Write $k_\pm=p_\pm(t_\pm)$ with $t_+=t$. Choose $[0,u_0]$ on the
+initial rise below all compact regular test levels. Since all later
+profile heights exceed $\phi_\sigma(u_0)$, the lower envelope on
+$[0,u_0]$ equals $\min_{[u,u_0]}\phi_\sigma$. Because
+$\phi_\sigma'=(E(\sqrt{2u}))'+O(\delta)$ there, Lemma~\ref{lem:rise-loss}
+allows us to integrate the initial rise in full at an action cost of
+$o(\delta)$. We then apply \eqref{eq:moving-end} to the resulting arcs.
+On a regular ascent, the upper envelope shows that the two turning
+levels $k_+,k_-$ agree up to $O(\sqrt\eps)=o(\delta)$, while the upper
+actions vanish; thus the inward fixed-level difference gives $U(t)$ in
+\eqref{eq:crest-splitting}.
+
+On the regular descent, let $z(k)$ be the descending inverse of $E$. By
+\eqref{eq:moving-end}, the upper action at fixed level $k$ admits the
+expansion $\mathcal O_\sigma(k)=\mathcal O_0(k)+\sigma\delta\Tr(z(k))+o(\delta)$,
+where $\mathcal O_0'(k)=f_e(z(k))<0$. Because both the paired upper hits
+and the reference upper hits agree, both upper deficits are the same
+positive number, so part~(i) yields
+\[
+ \mathcal O_+(k_+)-\mathcal O_-(k_-)=O(e_\eps),\qquad
+ -\eps(J_{o,+}-J_{o,-})=O(e_\eps).
+\]
+Since $\mathcal O_0'$ is bounded away from zero, it follows that
+$k_+-k_-=O(\delta)$, and expanding $\mathcal O_\sigma(k_\sigma)$ at the
+moving levels yields $f_e(t)(k_+-k_-)=-2\delta\Tr(t)+o(\delta)$. In the
+lower action, this level shift adds $f_e(a)(k_+-k_-)$ to the fixed-level
+difference $2\delta U(a)$. Dividing by $2\delta$ (with uniform
+remainders on compact regular branches) establishes \eqref{eq:crest-splitting}.
+
+Finally, for either test radius ($a_i$ or $z_i$), the common limiting
+cost $W$ achieves its unique minimum on the interval between the test
+and the mark $a_*$ at the test itself: indeed, $W$ increases up to the
+crest and decreases thereafter, with $W(z_i)=W(a_i)<W(a_*)$. On a fixed
+small neighborhood of the test, \eqref{eq:crest-splitting} separates the
+two terms $\mathcal N$ and $\mathcal L$ by a factor of at least
+$e^{c\delta/\eps}$, whereas outside this neighborhood we have
+$W\ge W(\mathrm{test})+3\gamma$ for some $\gamma>0$, and on a shorter
+subinterval containing the test we have $W<W(\mathrm{test})+\gamma$.
+Because both logarithmic costs converge uniformly to $W$, the signed
+integral over this neighborhood dominates the entire integral over its
+complement between the test and $a_*$. Integrating $Y_\Delta'$ backward
+or forward from $Y_\Delta(a_*)=0$ and using $\sgn\oscD=-\sgn Y_\Delta$
+(since $Y_\sigma=w_{i,\sigma}(0)^2/2$ with scaled lower hits $w_{i,\sigma}(0)<0$) yields the two
+asserted signs of $\oscD$. At the mark $a_*$ itself,
+\eqref{eq:crest-splitting} gives $\mathcal N\ne\mathcal L$ and hence
+$Y_\Delta'(a_*)\ne0$ whenever $U(a_*)\ne0$, making the zero simple.
+\end{proof}
