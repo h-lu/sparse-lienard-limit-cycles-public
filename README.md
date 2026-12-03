@@ -3,6 +3,25 @@
 Haibo Lu · Shanghai Institute of Technology · [ORCID](https://orcid.org/0009-0000-2717-5968)
 
 
+## Lean 4 formalization and CI
+
+The [Lean proof](formalization/) establishes the general main theorem for every
+integer $k\ge10$: exactly $k$ nonzero terms, no linear term, and a nonempty
+open coefficient set giving at least $4k-17$ distinct hyperbolic limit cycles
+in one classical Liénard system for each coefficient vector. The sharper
+$16L+10+3j$ count for $k=4L+6+j$ is also proved. See the
+[theorem-to-code map and local replay instructions](formalization/README.md)
+and the [GitHub Actions proof checks](https://github.com/h-lu/sparse-lienard-limit-cycles-public/actions/workflows/lean.yml).
+The Lean formalization covers the general theorem; it does not certify the
+separate degree-48 example.
+
+## License
+
+The original Lean sources and CI workflow are available under the
+[Apache License 2.0](formalization/LICENSE). Third-party dependencies keep
+their respective licenses ([attribution](formalization/vendor/PROVENANCE.md)).
+No license change is made to the archived papers or their existing materials.
+
 ## Current manuscript: R48
 
 [Paper (28 pages)](paper/r48/Sparse-Lienard-Positive-Valleys-R48.pdf) · [Portrait proof (2 pages)](paper/r48/Sparse-Lienard-R48-portrait-proof.pdf) · [Editable source and replay ZIP](paper/r48/r48-source.zip) · [Checksums](paper/r48/SHA256SUMS)
