@@ -1,5 +1,9 @@
 # Positive valleys and hyperbolic limit cycles in classical Liénard systems with a k-term primitive
 
+[![Lean proofs (manual run on main)](https://github.com/h-lu/sparse-lienard-limit-cycles-public/actions/workflows/lean.yml/badge.svg?branch=main&event=workflow_dispatch)](https://github.com/h-lu/sparse-lienard-limit-cycles-public/actions/workflows/lean.yml?query=branch%3Amain+event%3Aworkflow_dispatch)
+
+The badge reports the latest manually triggered Lean proof check on `main`. To run it, open **Actions → Lean proofs → Run workflow**. Pushes and pull requests do not run this check automatically.
+
 Haibo Lu · Shanghai Institute of Technology · [ORCID](https://orcid.org/0009-0000-2717-5968)
 
 
