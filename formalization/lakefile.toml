@@ -1,0 +1,20 @@
+name = "sparseLienard"
+version = "0.1.0"
+defaultTargets = ["SparseLienard"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[require]]
+name = "hilbert16"
+path = ".deps/hilbert16/lean"
+
+[[lean_lib]]
+name = "QuarticReturnTools"
+srcDir = "vendor/quartic"
+roots = ["PlanarDynamics.FirstReturn", "SmoothFirstReturn"]
+
+[[lean_lib]]
+name = "SparseLienard"
