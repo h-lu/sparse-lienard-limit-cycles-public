@@ -3,7 +3,13 @@ name: Lean proofs
 on:
   push:
     branches: [main]
+    paths:
+      - 'formalization/**'
+      - '.github/workflows/lean.yml'
   pull_request:
+    paths:
+      - 'formalization/**'
+      - '.github/workflows/lean.yml'
   workflow_dispatch:
 
 permissions:
