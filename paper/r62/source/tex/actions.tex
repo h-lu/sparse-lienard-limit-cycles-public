@@ -1,0 +1,205 @@
+\subsection{Arc integrals and intercept gaps}\label{subsec:actions}
+We need to know which parts of a half-orbit contribute to its lower
+hit. The envelopes in Lemma~\ref{lem:variational} identify the slow
+arcs, and the variational formula attaches an integral to each arc
+that is followed.
+
+In the scaled $(r,w)$ plane, the layer trajectories run horizontally,
+moving outward above the curve $w=\phi(r^2/2)$ and inward below it. We
+trace the outward leg backward and the inward leg forward from the turn
+$T$ to the vertical axis. By \eqref{eq:envelope-bounds}, their limiting
+paths as $\eps\to0$ follow the suffix extrema $m_T$ and $l_T$. Accordingly,
+we define the upper and lower slow-divergence actions by
+\[
+ \mathcal O(T)=\int_0^T\phi'\dd m_T,\qquad \mathcal I(T)=\int_0^T\phi'\dd l_T .
+\]
+Each integrates $(\phi')^2$ in $u$ only along the segments where its
+envelope follows the profile, as in the rising-arc limit of
+\cite[(3.17)]{CJLZ}.
+
+In the radius variable, a tracked arc of $E$ carries action
+$\int(E')^2\dd r/r$. For $F=E+\delta Q$ with $E$ even and $Q$ odd,
+reflection gives the half-profiles $E\pm\delta Q$. In the single well of
+\cite[Fig.~1, Theorem~2 and Proposition~1]{DMH}, the fast segment joins
+$L(r)<0$ to $r>0$ at equal height $F(L(r))=F(r)$, and the slow return
+has oriented integral $I(r)=\int_r^{L(r)}F'(x)^2\dd x/x$. Under
+$F'(x)/x>0$, exactly $m$ zeros of $I$, all simple, yield $m+1$ hyperbolic
+cycles for a suitable breaking parameter in the slow equation. For the
+lower-hit comparison of Lemma~\ref{lem:variational}(i), we orient each
+arc in increasing radius and set
+\begin{equation}\label{eq:action-variation}
+ f_e=E'/r,\qquad U(t)=\int_0^t(f_eQ'-f_e'Q)\dd r .
+\end{equation}
+At any regular $r>0$, differentiating the equal-height condition at
+$\delta=0$ gives $\partial_\delta L=-2Q(r)/E'(r)$, and hence
+$I(r)=-2\delta U(r)+O(\delta^2)$. For each valley arc selected by $m_T$
+or $l_T$, let the lower endpoint $c$ be critical or fixed at zero with
+$f_e(0)=0$. If the upper endpoint $a$ is regular at a moving level
+$k(\delta)$, then the derivative of the arc action at $\delta=0$ is
+\begin{equation}\label{eq:moving-end}
+ 2\int_c^a f_eQ'\dd r+f_e(a)E'(a)\dot a
+ = U(a)-U(c)+f_e(a)\dot k ,
+\end{equation}
+since $E'(a)\dot a=\dot k-Q(a)$. This formula applies on a descent as
+well as on an ascent, and shows that the derivative of the unperturbed
+action with respect to the terminal level is $f_e(a)$.
+
+At tail balance, we have $G_\sigma(h)<\ell<b_\sigma(\beta)$, and at
+positive heights both gaps from $\ell$ can be exponentially small. For an
+ordinary launch with turn $T$, the gap in the squared lower hit $Y$ is
+$Y(\infty)-Y(T)=\int_T^\infty Y'(v)\dd v$, so its exponential decay rate
+is governed by the least lower action over all later turns $v\ge T$. By
+contrast, the incoming rate is governed by the lower envelope capped at
+$h$. Once the separation between the actions of the two halves dominates
+the $O(e_\eps)$ error, where $e_\eps=\sqrt\eps+\eps|\log\eps|$, a smaller
+action gives a larger gap; because $b_\sigma(\beta)$ and $G_\sigma(h)$
+lie on opposite sides of $\ell$, this accounts for the opposite sign
+conventions in Lemma~\ref{lem:valley-rates}. Lemma~\ref{lem:actions}
+supplies all the action-to-gap estimates needed below: uniform envelope
+approximations for $J_o,J_i$, logarithmic return-gap formulas on compact
+turn intervals, and the tail-gap asymptotics for ordinary launches and
+incoming graphs.
+
+\begin{lemma}[Actions and logarithmic return gaps]\label{lem:actions}
+Let $0<\eps\to0$ and let each scaled half-profile $\phi$ be $C^1$,
+with $\phi(0)=0$. On each fixed $[0,A]$ in use let $L$ bound both
+$\|\phi'\|_\infty$ and $\operatorname{Var}\phi'$ independently of $\eps$,
+so $\|\phi\|_\infty\le AL$. At each such $\eps>0$, for the transverse
+hits of Lemma~\ref{lem:variational}(iii) at $0<T\le A$,
+\begin{equation}\label{eq:action-errors}
+ \max\big\{|-\eps J_o(T)-\mathcal O(T)|,\,
+           |\eps J_i(T)-\mathcal I(T)|\big\}\le3\sqrt{2\eps T}\,L .
+\end{equation}
+For $T,T+v\in[0,A]$ either action changes by at most $4L^2|v|$.
+For $T_1<T_2$ in a compact interval with $T_2-T_1$ bounded away from zero,
+\begin{align}
+ -\eps\log[X(T_2)-X(T_1)]&=\min_{[T_1,T_2]}\mathcal O+O(e_\eps),\label{eq:compact-upper}\\
+ -\eps\log[Y(T_2)-Y(T_1)]&=\min_{[T_1,T_2]}\mathcal I+O(e_\eps).\label{eq:compact-lower}
+\end{align}
+For the two tail estimates assume these compact bounds for every
+$A<\infty$, and fix $A_0,c,\kappa,b_*>0$ independent of $\eps$ with
+$\phi(u)\ge c u^{1+\kappa}$ and $\phi'(u)\ge b_*$ for $u\ge A_0$. An axis launch at $w=\bar\beta$
+gives $\bar b(\bar\beta)=b(M\bar\beta)/M$ above $\bar\ell=\ell/M$.
+Prescribing $w(\infty)=h$ gives $\bar G(h)=G(Mh)/M$ below $\bar\ell$.
+Assume $c_1\eps^p\le|\bar\ell|\le C_1$ for some $p\ge0$.
+Let the tested $\bar\beta,h$ belong to fixed compact subsets of
+$(0,\infty)$, with the ordinary launch turns $T(\bar\beta)$ uniformly
+bounded. Then
+\begin{align}
+ -\eps\log(\bar b(\bar\beta)-\bar\ell)
+   &=\inf_{T\ge T(\bar\beta)}\mathcal I(T)+O(e_\eps),\label{eq:ord-rate}\\
+ -\eps\log(\bar\ell-\bar G(h))
+   &=I_\infty(h)+O(e_\eps),\quad
+ I_\infty(h)=\int_0^\infty\phi'\dd\min(h,l_\infty),\quad
+ l_\infty(u)=\min_{v\ge u}\phi(v).\label{eq:inc-rate}
+\end{align}
+All estimates apply simultaneously to a fixed finite test list.
+\end{lemma}
+\begin{proof}
+We divide the proof into three steps: first we establish the compact
+action approximations and return-gap formulas, then we derive the
+ordinary tail-gap formula \eqref{eq:ord-rate} via a cutoff barrier, and
+finally we prove the incoming rate \eqref{eq:inc-rate}.
+
+\medskip
+\noindent\textbf{Step 1: Envelope approximation and compact return gaps.}
+Integrating by parts in \eqref{eq:turn-derivs} and applying the envelope
+bounds \eqref{eq:envelope-bounds} bounds each error in
+\eqref{eq:action-errors} by
+$\sqrt{2\eps T}\,(2\|\phi'\|_\infty+\operatorname{Var}\phi')\le3\sqrt{2\eps T}\,L$.
+Changing a turn by $\Delta T$ alters either envelope on the common
+interval by at most $L|\Delta T|$. Integration by parts on that interval
+then costs at most $(2L+\operatorname{Var}\phi')L|\Delta T|\le3L^2|\Delta T|$,
+while the added interval of length $|\Delta T|$ contributes at most
+$L^2|\Delta T|$, giving the Lipschitz bound $4L^2|v|$. Next, we
+integrate $X'$ or $Y'$ in \eqref{eq:turn-derivs} over $[T_1,T_2]$. For
+the upper bound, the minimum action over $[T_1,T_2]$ together with
+\eqref{eq:action-errors} bounds the integrand from above; for the lower
+bound, on a subinterval of length $\eps$ adjacent to a minimizer, the
+Lipschitz continuity of the action keeps the cost within $O(\eps+\sqrt\eps)$
+of the minimum. Taking $-\eps\log$ gives
+\eqref{eq:compact-upper}--\eqref{eq:compact-lower}.
+
+\medskip
+\noindent\textbf{Step 2: Tail cutoff error and ordinary return gap.}
+For the infinite endpoints, we choose $B$ far out on the rising tail, a
+fixed cutoff turn $T_c>4B$, and a height $h_c>\sup_{[0,4B]}\phi+1$ above
+all test levels. The inward leg from $T_c$ and the incoming graph with
+terminal height $h_c$ bracket $\bar\ell$ at the axis. At $3B$, the gaps
+of both trajectories below $\phi$ are $O(\sqrt\eps)$: for the finite
+turn this follows directly from \eqref{eq:envelope-bounds}, while for the
+incoming graph we fix $B_1>T_c$ on the uniform tail with
+$cB_1^{1+\kappa}>h_c+1$. Then for every $h'\in[h,h_c]$, the tail drop
+$h'-w_{h'}(B_1)$ is at most
+$\eps\int_{B_1}^\infty(cu^{1+\kappa}-h_c)^{-1}\dd u=O(\eps)$. At each $u\in[0,B_1]$, applying the squared-gap argument of
+\eqref{eq:envelope-bounds} to the level $m=\min(h',l_\infty(u))$---stopped
+at $B_1$ if $w_{h'}$ does not reach $m$ on $[u,B_1]$, where
+$0\le m-w_{h'}(B_1)\le h'-w_{h'}(B_1)=O(\eps)$---yields uniformly on
+$[0,B_1]$
+\[
+ 0\le \min(h',l_\infty)-w_{h'}\le\sqrt{2\eps B_1}+O(\eps).
+\]
+In particular, this bound holds at $3B$ with $h'=h_c$. On $[B,2B]$ both
+cutoff gaps below $\phi$ are at most $2\eps/b_*$, because a larger gap
+would grow at speed at least $b_*/2$ up to $3B$, contradicting the
+$O(\sqrt\eps)$ gap at $3B$. Subtracting the two inward differential
+equations contracts their distance down to the axis by a factor of at
+most $\exp[-b_*^2B/(4\eps)]$. Consequently, both cutoff errors at the
+axis are bounded by $(2\eps/b_*)\exp[-b_*^2B/(4\eps)]$. Once the rising
+tail exceeds all earlier extrema, $\mathcal I(T)$ increases at slope at
+least $b_*^2$, whereas the costs $\mathcal I(T(\bar\beta))$ and
+$I_\infty(h)$ remain bounded on the fixed test lists. Choosing $B$ so
+that $b_*^2B/4$ exceeds each such cost by at least $1$, we deduce
+\eqref{eq:ord-rate} from \eqref{eq:compact-lower}: replacing the cutoff
+intercept by $\bar\ell$ in the squared intercept gap introduces an
+exponentially smaller error, and removing the factor
+$(|\bar b|+|\bar\ell|)/2$ via $c_1\eps^p\le|\bar\ell|\le C_1$ costs
+$O(\eps|\log\eps|)$.
+
+\medskip
+\noindent\textbf{Step 3: Incoming return gap.}
+In scaled variables, Lemma~\ref{lem:tail-inward}(iv) gives
+$-\eps\log\bar G'(h')=\int_0^\infty(w_{h'}')^2\dd u$. The tail integral
+past $B_1$ contributes $O(\eps^2)$, and on $[0,B_1]$ integration by
+parts gives
+\[
+ \int (w_{h'}')^2\dd u
+ =\int\phi'\dd w_{h'}-\eps[\log(\phi-w_{h'})]_0^{B_1}.
+\]
+At $u=B_1$ the gap $\phi-w_{h'}$ is bounded above and below by positive
+constants, while at $u=0$ it is at least $|\bar\ell|$ and bounded above
+by the envelope estimate. Integrating by parts against the uniform
+estimate for $w_{h'}$ from Step~2 therefore shows that the right-hand
+side equals $I_\infty(h')+O(e_\eps)$. Since the capped envelope
+integrates $(l_\infty')^2$ on $\{l_\infty<h'\}$, $I_\infty$ is
+nondecreasing; furthermore, by monotonicity of $l_\infty$, its increase
+over a height interval of length $\Delta h'$ is at most
+$\|\phi'\|_{\infty,[0,B_1]}\Delta h'$. Integrating $\bar G'$ from $h$ to
+$h_c$—using the subinterval $[h,h+\eps]$ for the lower bound—and
+combining this with the cutoff error from Step~2 establishes
+\eqref{eq:inc-rate}.
+\end{proof}
+
+Flattening small dips on the initial rise costs only higher-order
+action in Lemmas~\ref{lem:valley-rates} and~\ref{lem:common-crest},
+as shown by the following estimate.
+\begin{lemma}[Loss on a rising arc]\label{lem:rise-loss}
+For Lipschitz $p$ on $[0,c]$, let $l(u)=\min_{[u,c]}p$,
+$N=\{p>l\}$, and $(p')_-=\max(-p',0)$. Then
+\[
+ 0\le\int_0^c\big((p')^2-(l')^2\big)\dd u
+ =\int_N(p')^2\dd u\le2\|p'\|_\infty\int_0^c(p')_-\dd u .
+\]
+If $\|p'-q'\|_\infty\le D\to0$ for a fixed Lipschitz $q$ with $q'>0$
+almost everywhere, the loss is $o(D)$.
+\end{lemma}
+\begin{proof}
+Almost everywhere we have $l'=0$ on $N$ and $l'=p'$ on $[0,c]\setminus N$.
+Thus $\int_N p'\dd u=[p-l]_0^c\le0$, which implies that the total rise
+$\int_N(p')_+\dd u$ on $N$ does not exceed the total descent
+$\int_N(p')_-\dd u$. Bounding $(p')^2$ by $\|p'\|_\infty|p'|$ and
+integrating over $N$ gives the stated inequality. In the perturbative
+case, since $p'=q'+(p'-q')$ and $q'>0$ almost everywhere, we have
+$\int_0^c(p')_-\dd u\le D|\{q'\le D\}|=o(D)$, while $\|p'\|_\infty$
+remains bounded.
+\end{proof}

@@ -1,0 +1,92 @@
+\subsection{Three powers realize the matches}
+The transfer criterion in Lemma~\ref{lem:after-match} requires the three
+matches M1--M3 on the two reflected profiles together with specific
+flank and exterior signs. In Proposition~\ref{prop:fold-closure}, we
+construct a fold family by adjoining exactly the three powers
+$d+1,d+3,d+8$ above the last valley and adjusting the seed coefficient
+$\lambda$, thereby meeting all hypotheses of Lemmas~\ref{lem:calibrate}
+and~\ref{lem:after-match} and realizing the full ordered return
+sequence at a finite scale $R$.
+\begin{proposition}[Closure by an outer fold]\label{prop:fold-closure}
+Let $P_\lambda=P_*+\lambda x^{m_0}$ be monic of even degree $d\ge10$
+with next term $b_1x^{d-1}$, $b_1>0$. All other powers are at least
+three, $3\le m_0\le d-3$ is odd and $P_*$ has zero coefficient at $m_0$.
+On a compact interval $I_\lambda$ avoiding zero suppose that $\Delta$
+has opposite strict endpoint signs and a unique interior zero $\lambda_0$,
+and that $N$ disjoint compact ordinary sign brackets persist. At
+$\lambda_0$ fix $s\in\mathbb R$ and physical heights $h_1>\cdots>h_m$
+with $\sigma_i=\sgn[G_+(h_i)-G_-(h_i+s)]\ne0$.
+
+For all sufficiently large $R$, adjoining exactly the powers $d+1,d+3,d+8$
+gives one primitive with the ordered returns of Lemma~\ref{lem:after-match},
+including the $N$ old brackets and the prescribed signs
+$\sigma_1,\ldots,\sigma_m$ at common finite launches.
+\end{proposition}
+
+\begin{proof}
+We divide the proof into three steps: first we construct the limiting
+fold pair $(E,Q)$ and fix its parameter $\rho$, next we verify the
+flank and exterior sign hypotheses of Lemma~\ref{lem:after-match}, and
+finally we embed $(E,Q)$ in a two-parameter box satisfying
+Lemma~\ref{lem:calibrate}.
+
+\medskip
+\noindent\textbf{Step 1: Limiting fold pair and the choice of $\rho$.}
+Write $e=d-2$. We define the limiting even fold profile $E=E_{\rm f}$ in
+Figure~\ref{fig:outer-fold} and its odd perturbation by
+\[
+ E=r^d-\frac{d}{d+8}r^{d+8},\quad f_e=E'/r=d r^e(1-r^8),\qquad
+ Q=r^{d-1}(1-r^2)(1-\rho r^2).
+\]
+Let $z(k)>1$ solve $E(z)=k$ on the descent, set
+$g=z(0)=(1+8/d)^{1/8}$, and write $\Tr(t)=U(t)-U(1)$. On the descent
+$r>1$, we have $dQ/f_e=B(r)(r^{-2}-\rho)$, where
+$B(r)=(r^{-3}+r^{-1}+r+r^3)^{-1}$. Since both $B(r)$ and $B(r)/r^2$
+decrease strictly for $r>1$, integrating by parts shows that
+$\Tr(g)=\int_1^g f_e^2(Q/f_e)'\dd r$ is affine and strictly increasing in
+$\rho$, with a strictly negative constant term. We fix the unique $\rho>0$
+such that $\Tr(g)=0$.
+
+\medskip
+\noindent\textbf{Step 2: Flank signs and exterior positivity.}
+Each difference $r^p-r^{p+2}$ contributes to $U(1)/d$ the quantity
+\[
+ -4\left[\frac{e}{(e+p)(e+p+2)}
+          -\frac{e+8}{(e+8+p)(e+10+p)}\right].
+\]
+Its sign is $-\sgn[e(e+8)-p(p+2)]$, which is negative at $p=e+1=d-1$ and
+positive at $p=e+3=d+1$. Since these two differences enter $Q$ with
+coefficients $1$ and $-\rho<0$, respectively, we have $U(1)<0$. At
+infinity, the leading terms give $\Tr(t)\sim3d\rho\,t^{2e+13}/(2e+13)>0$.
+Near $a=0$, we have $U(a)/f_e(a)\sim a^{d-1}/(2e+1)$, whereas
+$\Tr(z(E(a)))=O(a^d)$ because $\Tr(g)=0$; hence both $U(a)$ and
+$U(a)-f_e(a)\Tr(z(E(a)))/f_e(z(E(a)))$ are positive for $a>0$
+sufficiently small. Near $a=1$, we have $U(a)\to U(1)<0$, while
+$\Tr(z)/f_e(z)\to0$ as $z\downarrow1$ because $Q(1)=f_e(1)=0$ and the
+crest is simple; hence both expressions are negative for $a<1$
+sufficiently close to $1$. We may therefore fix $0<a_0<a_1<a_*<1$ such
+that both expressions are positive at $a_0$ and negative at $a_1$ and
+$a_*$, and write $z_i=z(E(a_i))$. Likewise, since $z(-v)\to\infty$ as
+$v\to\infty$, the asymptotic formula for $\Tr(t)$ allows us to fix
+$0<s_0<S_*$ with $\min_{s_0\le v\le S_*}\Tr(z(-v))>0$.
+
+\medskip
+\noindent\textbf{Step 3: Two-parameter family and application of the match lemmas.}
+Take $r_{\max}>z(-S_*)$. On $\operatorname{span}\{r^{d+1},r^{d+3}\}$, the
+two linear functionals $V\mapsto V(1)$ and
+$V\mapsto\int_1^g(f_e V'-f_e'V)\dd r$ are linearly independent: the
+kernel of the first is spanned by $r^{d+1}(1-r^2)$, on which the second
+equals minus the positive $\rho$-slope of $\Tr(g)$. Letting $V_1,V_2$ be
+the dual basis of these two functionals, we put
+$Q_\theta=Q+\theta_1V_1+\theta_2V_2$. Then $\Phi(\theta)=(\theta_1,\theta_2)$,
+so $\Phi$ vanishes uniquely at $\theta_*=0$ with invertible derivative;
+moreover, the coefficients of $r^{d+1}$ and $r^{d+3}$ in $Q$, namely
+$-(1+\rho)$ and $\rho$ at $\theta=0$, remain nonzero on a sufficiently
+small compact rectangle $B$ about $0$. Lemma~\ref{lem:calibrate} now
+produces M1--M3, the fixed profile expansion, and the radial lower
+barrier up to $\gamma R$ for all sufficiently large $R$. Since the
+compact limit $P_{\lambda_0}$ is monic with positive tails, and the
+flank and exterior signs established in Step~2 hold,
+Lemma~\ref{lem:after-match} yields the complete ordered sequence of
+returns.
+\end{proof}

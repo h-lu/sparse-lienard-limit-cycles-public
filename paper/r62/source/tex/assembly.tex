@@ -1,0 +1,138 @@
+\section{Adding a valley without losing earlier signs}\label{sec:assembly}
+To stack $L$ valleys inductively at separated scales, scale separation
+must accomplish two things simultaneously. On the previously constructed
+scales, the newly added high-degree terms must preserve all earlier
+strict signs, whereas on the new scale, the lower-degree polynomial must
+leave the four-term valley signs intact. The negative-height integral
+$J(H)$ presents the main extra difficulty, because even an old depth
+test samples radii all the way to infinity and must therefore be
+controlled by a uniform tail barrier.
+
+Fix $L\ge1$, $j\in\{0,1,2,3\}$, and an odd integer $n_0$. Set
+$n_i=n_0+3i$, $d_i=Dn_i$, $m_0=d_0/2=129n_0$, $\ell_0=2j$, and
+$\ell_i=0$ for $i\ge1$. With the terminal fold powers included at the
+end, the complete support will be
+\begin{equation}\label{eq:support-general}
+\begin{aligned}
+ S_{L,j}(n_0)={}&\{m_0,d_0-1,d_0\}\cup\{d_0-1+2i:1\le i\le j\}\\
+ &{}\cup\bigcup_{i=0}^{L-1}\{d_i+\ell_i+D-1,d_i+2D,d_i+3D-1,d_i+3D\}\\
+ &{}\cup\{d_L+1,d_L+3,d_L+8\}.
+\end{aligned}
+\end{equation}
+Its highest degree is $d_L+8=258n_0+774L+8$. A single threshold for
+$n_0$ suffices for all finite $L$ and all four $j\in\{0,1,2,3\}$, since
+Lemma~\ref{lem:compact-seed} applies at $129n_0$ and
+Lemma~\ref{lem:valley-local} applies at every $n_i\ge n_0$. The next
+lemma constructs the prepared even--odd pair $(E,Q)$ on the pre-fold
+support by adjoining the $j$ prefix odd powers and iteratively adding
+$L$ valleys, while preserving all earlier test signs and appending
+$6,6,4$ new sign changes per valley.
+
+\begin{lemma}[Persistence of the three sign lists]\label{lem:inductive-valleys}
+For such $n_0$ there are $E,Q$ as in Lemma~\ref{lem:valley-rates},
+with the even and odd powers in \eqref{eq:support-general} before the
+terminal fold, apart from the seed term $x^{m_0}$. Their lowest
+coefficients are one. The highest even coefficient is positive and
+the highest odd coefficient has sign $\omega=(-1)^j$. On increasing
+finite lists of heights or depths, $V_o,V_i,J$ have respectively
+$6L+j,6L+j,4L+j$ strict sign changes, each list running from $+$ to
+$\omega$.
+\end{lemma}
+\begin{proof}
+We divide the proof into three steps: first we insert the $j$ prefix odd
+powers above the seed, then we verify the geometry of an inductive
+valley perturbation at scale $S$, and finally we establish convergence of
+both the positive-height variations and the negative-height integrals on
+old and new scales.
+
+\medskip
+\noindent\textbf{Step 1: Inserting the $j$ prefix odd powers.}
+We start with $E=r^{d_0}$ and $Q=r^{d_0-1}$. Writing $e=d_0-2$, an odd
+term $b_p r^p$ with $d_0-1\le p\le d_0+5<2d_0-2$ contributes
+\[
+ b_p\frac{p-e}{p+e}r^p\quad\text{to } U/f_e,\qquad
+ b_p H^{(p+2)/d_0-2}\int_0^\infty\frac{t^{p+1}}{(1+t^{d_0})^2}\dd t
+ \quad\text{to } J(H).
+\]
+Both factors multiplying $b_p$ are positive. For $i=1,\ldots,j$, we
+successively insert the odd term of degree $p=d_0-1+2i$ with sign
+$(-1)^i$ and magnitude small enough to preserve all earlier test signs;
+its strictly larger exponent then dominates at a new larger test value
+in each variable. Because $E$ has no critical points on $r>0$, we have
+$V_o=V_i=U$, so each of the three lists acquires $j$ sign changes. This
+prefix step uses only the formulas for the variations, and after the
+first valley is added we will have $\deg Q=\deg E-1$, as required in
+\eqref{eq:prepared-poly}.
+
+\medskip
+\noindent\textbf{Step 2: Inductive valley perturbation and profile geometry.}
+Before adding block $i+1$, let the leading terms of $E$ and $Q$ be
+$\alpha r^d$ and $\beta r^{d-1+l}$, with $d=d_i$, $l=\ell_i$,
+$\alpha>0$, and $\sgn\beta=\omega$. In the local model of
+Section~\ref{subsec:valley-local}, we use $n=n_i$, $\gamma=l/D$, and
+$z_S=(r/S)^D$, and define the perturbed pair
+\begin{align*}
+ E_S&=E+\alpha r^d[C_\eta(z_S)-1],\\
+ Q_S&=Q+\beta r^{d-1+l}[B_\gamma(z_S)-qz_S-1].
+\end{align*}
+The newly added coefficients are $-(3-\eta)\alpha/S^{2D}$ and
+$2\alpha/S^{3D}$ on the two even powers, and $-(9/8+q)\beta/S^D$ and
+$\beta/(8S^{3D-l})$ on the two odd powers. These produce the next four
+exponents in \eqref{eq:support-general} and preserve the leading signs.
+
+On compact radial intervals, $(E_S,Q_S)\to(E,Q)$ in $C^2$ as
+$S\to\infty$. At the new scale $r=St$, dividing $E_S$ by $\alpha S^d$
+and $Q_S$ by $\beta S^{d-1+l}$ gives coefficientwise, and hence compact
+$C^2$, convergence to the isolated pair of \eqref{eq:isolated-pair},
+including at $t=0$. Consequently, for large $S$ the $2i$ old simple
+extrema persist near their original radii, while the rescaled limit
+supplies two additional simple extrema at $S(p_{\rm loc}+o(1))$ and
+$S(c_{\rm loc}+o(1))$. Starting from the positive monomial $r^{d_0}$,
+each block appends a negative and then a positive even coefficient at
+strictly higher powers, so the coefficients of $E_S'$ have $2i+2$ sign
+variations. Since the $2i+2$ distinct positive roots just found exhaust
+Descartes' bound counting multiplicity, all positive critical points of
+$E_S$ are simple. For large $S$, the new floor
+$\alpha S^d(m_{\rm loc}+o(1))$ exceeds all old tests and extrema. Since
+all floors remain positive and the lowest even coefficient is positive,
+we have $E_S>0$ on $r>0$.
+
+\medskip
+\noindent\textbf{Step 3: Convergence of positive variations and negative integrals.}
+At the old positive heights, the relevant inverses and the integrals in
+\eqref{eq:valley-U-K}--\eqref{eq:Vo-Vi-band} converge to their old
+values as $S\to\infty$. At the new heights $\alpha S^d h_{\rm loc}$,
+we divide the variations by $\alpha|\beta|S^{2d-3+l}$; in this
+normalization the bounded old sum $C_i^*$ tends to zero and, by the
+convergence at $r=St$, the new expressions converge to $\omega$ times the
+isolated variations.
+
+For the negative-height integral, observe that for $r\ge1$ the old
+even remainder $E-\alpha r^d=\sum_{p\le d-2}e_p r^p$ satisfies
+$|E/(\alpha r^d)-1|\le A_E r^{-2}$, where $A_E=\sum|e_p|/\alpha$. Since
+$C_\eta(z)/(1+z^3)$ has a positive infimum $c_n$ on $z\ge0$, we may
+choose $K\ge1$ with $A_E K^{-2}\le c_n/2$. Then for all $r\ge K$ and
+all $S\ge1$, we have the uniform bounds
+$E_S\ge\tfrac12 c_n\alpha r^d(1+z_S^3)$ and
+$|Q_S|\le C r^{d-1+l}(1+z_S^3)$. At old depths, the integrands therefore
+converge on compacts with the common integrable tail bound $C r^{l-d}$,
+since $l-d\le6-d_0<-1$. At a new depth $\alpha S^d H_{\rm loc}$, the
+rescaled integral is
+\[
+ \frac{\alpha^2 S^{d-1-l}}{|\beta|}J_S(\alpha S^d H_{\rm loc})
+ =\int_0^\infty
+ \frac{t\,Q_S(St)/(|\beta|S^{d-1+l})}
+      {(H_{\rm loc}+E_S(St)/(\alpha S^d))^2}\dd t .
+\]
+On $[0,1]$, the integrand is uniformly bounded by coefficientwise
+convergence and $H_{\rm loc}>0$. For $S\ge K$ and every $t\ge1$, the
+uniform bounds above give
+$E_S(St)/(\alpha S^d)\ge\tfrac12 c_n t^d(1+t^{3D})$ and bound the
+absolute integrand by $C t^{l-d}/(1+t^{3D})$. Dominated convergence then
+yields the limit $\omega J_{\rm loc}(H_{\rm loc})$. Because the first
+signs of all three new isolated lists equal $+$, multiplying by $\omega$
+aligns them with the last sign $\omega$ of the old lists. Choosing one
+sufficiently large $S$ therefore preserves all old test signs and adds
+$6$, $6$, and $4$ sign changes to $V_o$, $V_i$, and $J$, respectively.
+Iterating over the $L$ blocks proves the lemma.
+\end{proof}

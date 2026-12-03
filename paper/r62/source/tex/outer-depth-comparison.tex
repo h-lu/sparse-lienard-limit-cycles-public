@@ -1,0 +1,33 @@
+At the turns $\widehat T_\sigma(v)$ corresponding to the common scaled
+lower hit $w=-v$, set $J_\sigma(v)=J_{o,\sigma}+J_{i,\sigma}$ as in
+\eqref{eq:turn-derivs}. Along these trajectories, the lower envelope is
+constant and the upper envelope follows the descent from the crest, while
+the $O(\sqrt\eps)$ error in the terminal level contributes $O(\sqrt\eps)$
+in action. Equations \eqref{eq:action-errors} and \eqref{eq:moving-end}
+therefore give, uniformly for $s_0\le v\le S_*$,
+\[
+ -\eps J_\pm(v)=C(v)\pm\alpha\Tr(z(-v))+o(\alpha),\qquad
+ C(v)=\int_1^{z(-v)} f_e^2r\dd r.
+\]
+Write $\beta_\pm(v)$ for the corresponding physical upper hits, and put
+$K(v)=(\beta_+(v)^2-\beta_-(v)^2)/(2R^{2d})$. By the upper-hit match M2
+at $v=S_*$, we have $K(S_*)=0$. Differentiating
+$Y_\sigma(\widehat T_\sigma(v))=v^2/2$ with \eqref{eq:turn-derivs} gives
+$\widehat T_\sigma'(v)=v/\bigl(\eps e^{-J_{i,\sigma}}\bigr)$, and hence
+by the chain rule
+$\frac{\dd}{\dd v}X_\sigma(\widehat T_\sigma(v))=X_\sigma'(\widehat T_\sigma(v))\widehat T_\sigma'(v)=(\eps e^{J_{o,\sigma}})\widehat T_\sigma'(v)=v e^{J_\sigma}$,
+so $K'(v)=v(e^{J_+}-e^{J_-})$ and $\beta_\pm'(v)>0$. Because
+$\Tr(z(-v))$ has a positive minimum on $[s_0,S_*]$, we obtain
+$J_+(v)<J_-(v)$ and $K'(v)<0$ on $[s_0,S_*]$ for all sufficiently large
+$R$; in particular, $K(s_0)>0$ and $K'(S_*)<0$. Since
+$b_\pm(\beta_\pm(v))=-R^d v$ and $b_-'<0$, the sign of
+$\oscD(\beta_+(v))=b_+(\beta_+(v))-b_-(\beta_+(v))=b_-(\beta_-(v))-b_-(\beta_+(v))$
+agrees with the sign of $K(v)$. Both returns exist up to the common
+upper mark $\beta_*=\beta_\pm(S_*)$ by monotonicity of $X_\pm$ from zero.
+Consequently, $\oscD(\beta_{\rm ext})>0$ at $\beta_{\rm ext}=\beta_+(s_0)$,
+and at the mark $\beta_*$ we have
+\[
+ \oscD'(\beta_*)\beta_+'(S_*)
+ =-b_-'(\beta_*)[\beta_+'(S_*)-\beta_-'(S_*)]
+ =-b_-'(\beta_*)R^{2d}K'(S_*)/\beta_*\ne0 .
+\]

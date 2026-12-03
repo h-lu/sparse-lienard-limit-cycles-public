@@ -1,0 +1,337 @@
+\subsection{Which rising arcs enter the return}\label{subsec:valley-rates}
+For a valley whose floor lies above zero, the ordinary and incoming
+positive-height comparisons can differ because the incoming graph
+crosses from the outer rise to the inner rise along the floor level. In
+the singular geometry of Figure~\ref{fig:valley}, this horizontal jump
+lands on the preceding rise at $a_1>0$ with nonzero slope, since the
+floor height lies strictly inside its range. Before specializing to
+explicit powers, we identify the first-order action variations $V_o,V_i$
+at positive heights and the weighted integral $J(H)$ at negative heights
+on a general multi-valley prepared profile.
+
+\input{tex/valley-geometry.tex}
+
+Let $m_0\ge5$ be odd, $d_0=2m_0$, and $b>0$. Assume that the trinomial
+$x^{d_0}+bx^{d_0-1}+\lambda x^{m_0}$ has the return properties provided
+by Lemma~\ref{lem:compact-seed}: on a compact interval
+$I_\lambda\subset(-\infty,0)$, its tail difference $\Delta$ has opposite
+strict endpoint signs and a unique interior zero $\lambda_0$, two
+disjoint bounded ordinary sign brackets persist throughout $I_\lambda$,
+and at balance two fixed negative heights carry strict incoming signs
+$-,+$ in decreasing order. Let $E$ be an even polynomial, positive on
+$r>0$, with lowest term $r^{d_0}$ and degree $d_{\rm top}$, and let $Q$
+be odd with lowest term $r^{d_0-1}$, remaining powers above $d_0$, and
+degree $d_{\rm top}-1$. Suppose that the positive critical points of
+$E$ are simple and ordered as $p_1<c_1<\cdots<p_L<c_L$, with crests
+$M_i=E(p_i)$ and minima $\mu_i=E(c_i)$ satisfying
+\begin{equation}\label{eq:valley-ordering}
+ 0=M_0<\mu_1<M_1<\cdots<\mu_L<M_L<\mu_{L+1}=\infty .
+\end{equation}
+With $c_0=0$, let $a_i\in(c_{i-1},p_i)$ solve $E(a_i)=\mu_i$, and put
+$a_{L+1}=\infty$. Using $f_e$ and $U$ from \eqref{eq:action-variation},
+we set
+\begin{equation}\label{eq:valley-U-K}
+ C_j^*=\sum_{i=1}^j[U(a_i)-U(c_i)+f_e(a_i)Q(c_i)],\qquad C_0^*=0 .
+\end{equation}
+We form the prepared primitive at scale $A$ by setting
+\begin{equation}\label{eq:prepared-poly}
+ P_{A,\lambda}(x)=A^{d_0}E(x/A)+b A^{d_0-1}Q(x/A)+\lambda x^{m_0}.
+\end{equation}
+As $A\to\infty$, $P_{A,\lambda}$ converges in $C^1$ on compact sets to
+the trinomial seed. Moreover, since $E(r)/r^{d_0}$ has a positive infimum
+on $r>0$ and $r|Q|/E$ is bounded there by the lowest and highest powers,
+we have a uniform tail barrier $P_{A,\lambda}(\pm x)\ge c x^{d_0}$ for
+$x\ge K$ when $A$ is large and $\lambda\in I_\lambda$. Applying
+Lemma~\ref{lem:tail-inward}(ii)--(iv), also along convergent sequences of
+$\lambda$, yields a unique balance $\lambda_A\to\lambda_0$, at which the
+two compact ordinary brackets and the two compact incoming signs of the
+seed persist. The following lemma determines the signs of $\oscD$ and
+$G_+-G_-$ at finite lists of scaled positive heights and negative depths
+for $P_{A,\lambda_A}$.
+
+\begin{lemma}[Ordinary and incoming signs at a prepared valley]\label{lem:valley-rates}
+At $\lambda_A$ test the axis launch $\beta=A^{d_0}h$ and the graph
+with $y(\infty)=A^{d_0}h$. Fix finitely many $h>0$ away from the
+critical heights $M_i,\mu_i$. For all sufficiently large $A$, the signs
+of $\oscD(\beta)$ and $(G_+-G_-)(A^{d_0}h)$ are $-\sgn V_o(h)$ and
+$\sgn V_i(h)$, respectively, whenever the corresponding coefficient is
+nonzero. For $M_j<h<\mu_{j+1}$ let $t\in(c_j,a_{j+1})$ solve
+$E(t)=h$. Then $V_o=V_i=C_j^*+U(t)$. For $\mu_i<h<M_i$ let $v>c_i$
+be the first ascending inverse of $h$ past the minimum. Then
+\begin{equation}\label{eq:Vo-Vi-band}
+ V_o=P_i=C_{i-1}^*+U(a_i)+f_e(a_i)Q(c_i),\qquad
+ V_i=P_i+U(v)-U(c_i).
+\end{equation}
+At physical heights $-A^{d_0}H$ from any fixed finite list of depths
+$H>0$ with $J(H)\ne0$, the incoming sign is $\sgn J(H)$, where
+\begin{equation}\label{eq:J-def}
+ J(H)=\int_0^\infty \frac{rQ(r)}{(H+E(r))^2}\dd r .
+\end{equation}
+\end{lemma}
+\begin{proof}
+We divide the proof into four steps: first we rescale and check the
+hypotheses of Lemma~\ref{lem:actions}, then we identify the rising arcs
+tracked by the lower envelopes at positive heights, next we compute the
+first-order variations $V_o$ and $V_i$, and finally we evaluate the
+incoming difference at negative heights.
+
+\medskip
+\noindent\textbf{Step 1: Scaling and uniform action error bounds.}
+We scale the axes by $\Lambda=A$ and $M=A^{d_0}$, and set $\tau=A^{-1}$
+and $\eps=A^{2-2d_0}$. In the radial variable $r$, the scaled profiles
+are $p_\sigma=E+\sigma b\tau Q+\sigma\lambda_A A^{-m_0}r^{m_0}$. In $u=r^2/2$, their $u$-slopes
+$\phi_\sigma'(u)=p_\sigma'(\sqrt{2u})/\sqrt{2u}$ (extended by zero at
+$u=0$) have bounded variation on compact intervals, being finite sums of
+powers of $u$ with exponent greater than $1$, and vanish at $u=0$. Moreover, their fixed
+positive even leading coefficient dominates the bounded lower
+coefficients both in the profiles and in their derivatives on a common
+tail. For the fixed finite list of positive test heights, a radius past
+the last crest has height above every test and bounds all launch turns,
+while tail convergence gives $|\bar\ell|\asymp A^{-d_0}=\eps^{d_0/(2d_0-2)}$.
+Consequently, the $O(e_\eps)$ errors in \eqref{eq:ord-rate} and
+\eqref{eq:inc-rate} are $o(\tau)$.
+
+\medskip
+\noindent\textbf{Step 2: Active rising arcs for positive heights.}
+Put $q(u)=E(\sqrt{2u})$ and $\phi_\sigma(u)=p_\sigma(\sqrt{2u})$. We
+choose $u_0>0$ on the first rise so that $q(u_0)$ lies strictly below
+all positive test heights and all subsequent minima. Beyond $u_0$,
+compact $C^2$ convergence and the uniform rising tail preserve the
+regular crossings and local minima; we denote their radii by
+$a_{i,\sigma}$ and $c_{i,\sigma}$, respectively. By the height margins
+and \eqref{eq:envelope-bounds}, all launch turns lie beyond $u_0$. For
+$u\le u_0$, both lower envelopes coincide with $\min_{[u,u_0]}\phi_\sigma$,
+since the cap height $h$ and all later heights exceed $\phi_\sigma(u_0)$.
+Because $\|\phi_\sigma'-q'\|_\infty=O(\tau)$ on $[0,u_0]$,
+Lemma~\ref{lem:rise-loss} shows that flattening small dips on the initial
+rise changes the action by $o(\tau)$, so we may include the full initial
+arc up to this error.
+
+Along any rise past $c_{j,\sigma}$, the suffix minimum skips the
+intervals $(a_{i,\sigma},c_{i,\sigma})$ for $i\le j$, and its action
+grows strictly with the turn radius. As later turns descend toward
+$c_{j+1,\sigma}$, the tracked endpoint retreats to $a_{j+1,\sigma}$, and
+all subsequent minima are strictly higher. By the upper envelope bound,
+a regular launch turn lies within $O(\sqrt\eps)$ in radius of the first
+rising inverse of $p_\sigma=h$. For $M_j<h<\mu_{j+1}$, both the ordinary
+and incoming rates therefore track $[c_{i-1,\sigma},a_{i,\sigma}]$ for
+$i\le j$ together with the rise from $c_{j,\sigma}$ to this inverse, up
+to the $o(\tau)$ turn error. For $\mu_i<h<M_i$, the ordinary launch turns
+before the $i$-th crest, so the minimum in \eqref{eq:ord-rate} occurs at
+$T=c_{i,\sigma}^2/2$, where the last tracked rise terminates at
+$a_{i,\sigma}$; by contrast, the capped envelope in \eqref{eq:inc-rate}
+also follows the outer rise from $c_{i,\sigma}$ to the post-valley
+inverse of $h$ (Figure~\ref{fig:valley}).
+
+\medskip
+\noindent\textbf{Step 3: First-order variations $V_o$ and $V_i$.}
+Writing $E+aQ+cr^{m_0}$, each full-arc integral depends smoothly on both
+perturbation coefficients $(a,c)$ by regular landing, simple
+criticality, and termwise integration near zero. Evaluating at
+$(a,c)=(\sigma b\tau,\sigma\lambda_A A^{-m_0})$, where
+$\lambda_A\to\lambda_0$, the seed coefficient satisfies
+$c=O(\tau^{m_0})=o(\tau)$, so only the $a$-derivative enters at leading
+order. For the profile $E+\delta Q$, the level derivative $\dot k$ in
+\eqref{eq:moving-end} is $Q(c_i)$ at each completed rise ending at $a_i$
+(where $E(a_i)=\mu_i$), contributing $f_e(a_i)Q(c_i)$ to the action
+derivative, and zero at a fixed height $h$. Summing
+the derivatives of the active arcs gives exactly $V_o(h)$ and $V_i(h)$,
+so the plus--minus action differences are $2b\tau V_o(h)+o(\tau)$ and
+$2b\tau V_i(h)+o(\tau)$, respectively. At tail balance, the positive
+ordinary gaps in \eqref{eq:ord-rate} lie above the common intercept
+$\bar\ell$, whereas the incoming gaps in \eqref{eq:inc-rate} lie below
+it. Whenever the leading variation is nonzero, a smaller action yields
+a larger gap, which gives the asserted opposite sign conventions for
+$\oscD(\beta)$ and $(G_+-G_-)(A^{d_0}h)$.
+
+\medskip
+\noindent\textbf{Step 4: Incoming signs at negative heights.}
+Finally, for a fixed depth $H>0$, we have $p_\sigma+H\ge(E+H)/2$
+globally for all sufficiently large $A$. Integrating from infinity at
+level $-H$, the scaled inward leg drops by at most
+$2\eps\int_0^\infty r/(E+H)\dd r=O(\eps)$, so replacing the inward leg by
+$-H$ in its intercept integral costs $O(\eps^2)$. Subtracting the two integrals gives
+\[
+ \bar G_+(-H)-\bar G_-(-H)
+ =\eps\int_0^\infty\frac{r(p_+-p_-)}{(p_++H)(p_-+H)}\dd r+O(\eps^2)
+ =2b\eps\tau J(H)+o(\eps\tau).
+\]
+Here dominated convergence applies because $\deg Q<\deg E$, and
+$A^{-m_0}+\eps=o(\tau)$ ensures that $2b\eps\tau J(H)$ is the leading
+term. Thus $(G_+-G_-)(-A^{d_0}H)$ has sign $\sgn J(H)$ whenever
+$J(H)\ne0$.
+\end{proof}
+
+\subsection{Four new powers}\label{subsec:valley-local}
+We now construct the four-term valley block on its own radial scale,
+showing in Lemma~\ref{lem:valley-local} that two even powers and two
+odd powers produce $6$, $6$, and $4$ strict sign changes in $V_o$, $V_i$,
+and $J$, respectively. Fix $D=258$, $d=Dn$, and $z=r^D$. For
+$j\in\{0,1,2,3\}$, put $l=2j$, $\gamma=l/D$, $\eta=(2/3)^n$, and
+$q=(3/4)^{\lfloor n/2\rfloor}$, where the shift $l$ allows us to insert
+$j$ odd powers before the first valley. We define
+\begin{align}
+ C(z)&=(1-z)^2(1+2z),\quad C_\eta=C+\eta z^2,\qquad
+ B_\gamma(z)=1-\tfrac98z+\tfrac18 z^{3-\gamma},\label{eq:valley-shapes}\\
+ E(r)&=r^d C_\eta(z),\qquad Q(r)=r^{d-1+l}(B_\gamma(z)-qz).
+ \label{eq:isolated-pair}
+\end{align}
+In addition to $d$ and $d-1+l$, these profiles use exactly the four new
+powers $d+2D,d+3D$ and $d+l+D-1,d+3D-1$. With $D=258$, the seed
+exponent $(D/2)n_0=129n_0$ is odd whenever $n_0$ is odd, and
+$\gamma\le1/43$ keeps $4/5\le z^{-\gamma}\le5/4$ at all six positive
+test nodes for all four values of $j$. Since $B_\gamma(1)=0$, the small
+perturbation $-qz$ controls the sign of $Q$ near the valley floor
+without altering its limiting signs at the nodes away from $z=1$.
+
+\begin{lemma}[Strict signs of one valley]\label{lem:valley-local}
+For every $j\in\{0,1,2,3\}$ and every sufficiently large integer $n$,
+the even profile in \eqref{eq:isolated-pair} is positive on $r>0$ and
+has a single simple local maximum $p$ followed by a single simple local
+minimum $c$, with $0<E(c)<E(p)$. For this pair the variations
+$V_o(h),V_i(h)$ and the integral $J(H)$ have respectively $6,6,4$
+strict sign changes on finite lists of increasing positive heights
+$h$ or depths $H$. All three lists start and end strictly positive.
+\end{lemma}
+
+\begin{proof}
+We divide the proof into four steps: first we locate the crest and floor
+of $E$, next we certify the six sign changes in $V_o$ and $V_i$, then we
+determine the signs of $J(H)$ at the two largest depths ($w>1$), and
+finally we compare the regular and floor contributions at the three
+shallow depths ($w<1$).
+
+\medskip
+\noindent\textbf{Step 1: Valley geometry and floor asymptotics.}
+Write $P(z)=z^n C_\eta(z)$ (so $E(r)=P(z)$) and set $k_0=2/3$. The
+cubic polynomial $z^{1-n}P'(z)=n-(n+2)(3-\eta)z^2+2(n+3)z^3$ takes
+values with signs $+,-,+$ at $0,1-1/n,1$, respectively, the middle
+value being $-3/n+O(n^{-2}+n\eta)$. By Descartes' rule of signs, $P'$
+has exactly two simple positive roots $z_p<z_c$, corresponding to a
+local maximum $p=z_p^{1/D}$ and a local minimum $c=z_c^{1/D}$. The
+crest height $M=P(z_p)$ is bounded above on $0\le z\le1$ and bounded
+below by $P(1-1/n)\sim3/(\mathrm e n^2)$. On $|z-1|\le n^{-2}$, we have
+$P''=6+O(n^{-1}+n^2\eta)$ and $P'(1)=(n+2)\eta$, which gives
+$z_c=1-(n+2)\eta(1+o(1))/6$, floor height $m=P(z_c)\sim\eta$, and
+$Q(c)=-q(1+o(1))$ because $q\asymp(\sqrt{3/4})^n$ and $2/3<\sqrt{3/4}$.
+Bracketing the first rising inverse $a$ of $m$ between any two fixed
+$z$-values close to and on opposite sides of $k_0$ shows that
+$a^D\to k_0$ and $a^d\sim m/C(k_0)$, where $C(k_0)=7/27$.
+
+\medskip
+\noindent\textbf{Step 2: Positive-height variations $V_o$ and $V_i$.}
+For $r=z^{1/D}$, we have $f_e=d r^{d-2}(C_\eta+zC_\eta'/n)$. Integrating
+the finitely many powers in $f_eQ'-f_e'Q$ gives, uniformly on compact
+positive $z$-intervals,
+\[
+ \frac{(2d-3+l)U(r)}{d\,r^{2d-3+l}}\longrightarrow
+ W=(1+l)CB_\gamma+Dz(CB_\gamma'-C'B_\gamma).
+\]
+Writing $\xi=z^{-l/D}$ and using the identity $3C-zC'=3(1-z^2)$, we
+obtain
+\[
+ 8W=(8-9z)((1+l)C-DzC')-9DzC+\xi z^3(C+3D(1-z^2)).
+\]
+At the six test nodes below, $\xi\in[1,5/4]$ for $z<1$ and
+$\xi\in[4/5,1]$ for $z>1$, because $6/D=1/43$ and $(5/4)^{43}>2^{13}$.
+Since $W$ is affine in $(l,\xi)$, its extrema on the rectangle
+$0\le l\le6$ with these $\xi$-bounds are attained at the corners. The
+minimizing corners and lower bounds for $sW$ are
+\begin{equation}\label{eq:block-certificate}
+\begin{array}{c|rrrrrr}
+ z&2^{-13}&1/8&1/2&3/2&16&2^{13}\\
+ s&+1&-1&+1&+1&-1&+1\\
+ (l,\xi)_{\min}&(0,1)&(6,5/4)&(0,1)&(6,1)&(0,4/5)&(6,4/5)\\
+ \min(sW)>&9/10&10&20&300&10^7&10^{22}
+\end{array}
+\end{equation}
+For reference, at the second corner we have $W=-44226735/4194304$. At
+the first three nodes, $E(r)<m$ for all large $n$, so both variations
+$V_o$ and $V_i$ equal $U(r)$ and carry signs $+,-,+$. At the last three
+nodes, $E(r)>M$; the added constant $U(a)-U(c)+f_e(a)Q(c)$ has terms
+of orders $O(m^2)$, $O(1)$, and $O(nmq)$ by the same uniform expansion
+and the formula for $f_e$, whereas at these nodes $z\ge3/2$ and
+$d/(2d-3+l)\to1/2$ yield $|U(r)|\gtrsim(9/4)^n$. Hence the signs
+$+,-,+$ of $U(r)$ persist in both $V_o$ and $V_i$. Between the two
+triples (at heights $\mu_1<h<M_1$), we have $f_e(a)>0$ and
+\[
+ P_1/f_e(a)=U(a)/f_e(a)+Q(c)=O(m/n)-q(1+o(1))<0.
+\]
+Thus $V_o<0$ in the valley band. Choosing a height $h>m$ sufficiently
+close to $m$ that the post-valley inverse $v>c$ lies close enough to
+$c$ for $|U(v)-U(c)|<|P_1|/2$, we also obtain $V_i<0$ at the same
+height. Together with the six node heights, this gives six sign changes
+in each ordered positive-height list.
+
+\medskip
+\noindent\textbf{Step 3: Negative-height integral $J(H)$ at high depths $w>1$.}
+For the negative heights, put $\nu=(1+l)/D$. Changing variables to
+$z=r^D$ in \eqref{eq:J-def} yields
+\begin{equation}\label{eq:J-in-z}
+ DJ(H)=\int_0^\infty \frac{z^{n+\nu-1}(B_\gamma(z)-qz)}
+                              {(H+P(z))^2}\dd z .
+\end{equation}
+We sample at $H=w^n$ for $w=1/2,2/3,7/8,3/2,4$ in that order. At the
+first three nodes, $B_\gamma(w)\ge B_0(w)=(1-w)(8-w-w^2)/8>0$; at
+$w=3/2$, $B_\gamma(3/2)\le B_0(3/2)=-17/64<0$; and at $w=4$,
+$B_\gamma(4)=-7/2+8/4^\gamma>1/2>0$ since $4^\gamma<2$.
+
+Let $z_0=15/16$. For $w<1$ we first isolate the regular part $z\le z_0$
+in \eqref{eq:J-in-z}, and for $w>1$ we isolate $z\ge b_w$ with a fixed
+$1<b_w<w$. On either region, substituting $z=wX^{1/n}$ and multiplying by $nH$ gives
+the rescaled integrand
+\[
+ \frac{z^\nu(B_\gamma(z)-qz)}{(1+XC_\eta(z))^2}
+ \longrightarrow \frac{w^\nu B_\gamma(w)}{(1+XC(w))^2}.
+\]
+This integrand is dominated by $C_1(1+X)^{-2}$ there (since $C_\eta$ is
+bounded below on the bounded low part, while on the high part
+$C_\eta\ge c(1+z^3)$ and $|B_\gamma-qz|\le C_2(1+z^3)$, with $z\le w$
+when $X\le1$). Thus the limiting normalized mass of this region is
+$w^\nu B_\gamma(w)/C(w)$. For $w>1$, the omitted part $z<b_w$ has
+absolute normalized mass $O(n(b_w/w)^n)$ by the denominator bound $H^2$,
+which vanishes as $n\to\infty$. Since $B_\gamma(3/2)<0$ and
+$B_\gamma(4)>0$, this proves the last two signs $-,+$.
+
+\medskip
+\noindent\textbf{Step 4: Negative-height integral $J(H)$ at low depths $w<1$.}
+At the three low samples $w=1/2,2/3,7/8$, we compare the positive
+regular mass $w^\nu B_\gamma(w)/C(w)$ from $z\le z_0$ with the negative
+contribution from $z\ge z_0$ near the floor $z_c$, showing that the
+floor contribution dominates only at $w=2/3$. Set $x=z-z_c$,
+$N=z^{n+\nu-1}(B_\gamma-qz)$, $\delta=n^{-2}/2$, and $a_H=H+m$. On
+$|x|\le\delta$, we have $z^n=1+O(n^{-1})$, $C_\eta=O(n^{-4})$, and
+$C_\eta'=O(n^{-2})$. By the product rule, $P''=6+O(n^{-1})$,
+$P'''=O(n)$, and $N^{(k)}=O(n^k)$ for $0\le k\le2$, uniformly in the
+four shifts $j$. Because $z_c-1=O(n\eta)=o(q)$ and $B_\gamma(1)=0$, we
+have $N(z_c)=-q(1+o(1))$. Setting $b_n=N'(z_c)/P''(z_c)=O(n)$, Taylor
+expansion about $z_c$ gives
+\[
+ N(z)=N(z_c)+b_nP'(z)+O(n^2x^2),\qquad
+ P(z)-m=(3+O(n^{-1}))x^2 .
+\]
+In \eqref{eq:J-in-z}, the $b_nP'$ term integrates explicitly to
+$[-b_n/(H+P)]_{z_c-\delta}^{z_c+\delta}=O(n\delta^{-2})$, while the
+Taylor remainder contributes $O(n^2/\sqrt{a_H})$ upon integrating
+$x^2/(a_H+2x^2)^2$. For the constant term $N(z_c)$, we bound the
+quadratic coefficient between $3-C_1/n$ and $3+C_1/n$; extending the
+resulting integrals from $|x|\le\delta$ to $\mathbb R$ costs
+$O(q\delta^{-3})$, and
+$\int_{\mathbb R}(a_H+kx^2)^{-2}\dd x=\pi/(2\sqrt{k}\,a_H^{3/2})$. On
+the remainder of $[z_0,2]$, we have $|z-1|\gtrsim\delta$, which gives
+$C_\eta\gtrsim n^{-4}$ and an absolute mass of $O(n^8z_0^{-n})$; past
+$z=2$, the integrand is $O(z^{-n+\nu-4})$ with tail $O(2^{-n})$. After
+multiplying by $nH$, the Taylor error is $O(n^3\sqrt H)$, and the
+endpoint, extension, and exterior errors are $O(n^9(w/z_0)^n)$ because
+$w<z_0<1$. Consequently, the normalized contribution from $z\ge z_0$ is
+\begin{equation}\label{eq:depth-asymptotic}
+ -\frac{\pi}{2\sqrt3}\frac{nqH}{(H+m)^{3/2}}(1+o(1))
+   +O\bigl(n^3\sqrt H+n^9(w/z_0)^n\bigr).
+\end{equation}
+Both error terms vanish as $n\to\infty$. At $w=1/2,2/3,7/8$, the
+exponential bases of $qH/(H+m)^{3/2}$ are respectively
+$\sqrt{81/128}<1$, $\sqrt{9/8}>1$, and $\sqrt{6/7}<1$. Therefore, the
+contribution in \eqref{eq:depth-asymptotic} tends to $0$ at the first
+and third samples and to $-\infty$ at the middle one. Combining all five
+depths gives the strict signs $+,-,+,-,+$.
+\end{proof}

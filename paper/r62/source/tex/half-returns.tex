@@ -1,0 +1,287 @@
+\section{Half-return maps and slow-divergence actions}\label{sec:toolkit}
+\input{tex/roadmap.tex}
+
+\subsection{Finite turns}
+To treat both halves of the phase plane uniformly, we reflect the left
+half-arc across the vertical axis and reverse its time direction. A
+\emph{turn} of a half-trajectory is a point of greatest radius $r=|x|$.
+Since every primitive considered here vanishes to order at least two at
+zero, putting $r=|x|$ and $P(r)=F(\sigma r)$ with $\sigma=\pm1$ reduces
+the equations on either half-plane to
+\begin{equation}\label{eq:half-system}
+ \dot r=y-P(r),\qquad \dot y=-r,\qquad
+ \frac{\dd u}{\dd y}=P(\sqrt{2u})-y,\quad u=r^2/2 .
+\end{equation}
+In Filippov's potential coordinate~\cite[(5)--(6)]{Filippov}, we have
+$u_{yy}=-1$ whenever $u_y=0$, so a half-trajectory admits at most one
+turn. From a given finite turn, the radius decreases along both the
+outward and inward legs toward the vertical axis. On this bounded radial
+range, integrating $\dd u/\dd y=P(\sqrt{2u})-y$ gives
+$u=-y^2/2+O(1+|y|)$, so the nonnegativity $u\ge0$ keeps $y$ bounded. A
+positive limiting radius would contradict $\dot y=-r$, while near the
+origin the angular speed $-1+O(|(r,y)|)$ prevents the trajectory from
+approaching the origin within a single half-plane. Consequently, both
+axis crossings are transverse. We call a compact interval of upper
+launches $\beta>0$ an \emph{ordinary sign bracket} if both half-arcs
+return transversely throughout the interval and $\oscD$ has opposite
+strict signs at its endpoints. For trinomial matching and its
+multiplier, see \cite[Proposition~2.1 and (3.5)--(3.7)]{CJLZ}.
+
+The next lemma records the three foundational tools for finite
+half-returns: the bijection between zeros of $\oscD$ and periodic
+orbits together with the return multiplier, the variational and
+monotone-profile comparison formulas for $b_\sigma(\beta)$, and the
+scaled turn derivatives and suffix-extremum envelope bounds.
+
+\begin{lemma}[Half-return variations and scaled envelopes]\label{lem:variational}
+\textup{(i)} On the set of upper launches for which both half-arcs
+return transversely, the zeros of $\oscD$ correspond bijectively to periodic orbits.
+At a zero the return multiplier is $b_+'(\beta)/b_-'(\beta)$.
+
+\textup{(ii)} For polynomial $P$ with $P'(r)=O(r)$ at zero, transverse
+half-returns are analytic in launch and coefficients. Put $b=b_\sigma(\beta)$,
+$r=\sqrt{2u(y)}$, $g(y)=P'(r)/r$ and $J=\int_b^\beta g\,\dd y$.
+For $P=P_\mu$ the launch and fixed-launch coefficient derivatives
+of~\cite[(2.16), (2.42)]{CJLZ} are
+\begin{equation}\label{eq:b-param}
+ b'(\beta)=\frac{\beta}{b}e^{-J},\qquad
+ \partial_\mu b=-\frac1b\int_b^\beta e^{-\int_b^y g(v)\dd v}
+                    \partial_\mu P_\mu(r(y))\,\dd y .
+\end{equation}
+For arcs from the same upper launch, if $P_2\ge P_1$ on their radial
+ranges and the inequality is strict on an open interval traversed by
+both arcs, then $b_2>b_1$.
+
+\textup{(iii)} At scales $\Lambda,M>0$ write $r=|x|/\Lambda$,
+$u=r^2/2$, $w=y/M$, $\eps=(\Lambda/M)^2$ and
+$\phi(u)=P(\Lambda r)/M$. At a turn $T$ in the $u$ coordinate the
+outward and inward legs $w_o,w_i$ solve
+$w'=\eps/(\phi-w)$ with $w_o>\phi>w_i$ before the turn and
+$w_o(T)=w_i(T)=\phi(T)$. Define $X(T)=w_o(0)^2/2$, $Y(T)=w_i(0)^2/2$.
+Then
+\begin{equation}\label{eq:turn-derivs}
+ X'=\eps e^{J_o},\quad Y'=\eps e^{-J_i},\qquad
+ -\eps J_o=\int_0^T\phi'\dd w_o,\quad
+ \eps J_i=\int_0^T\phi'\dd w_i,\quad J=J_o+J_i .
+\end{equation}
+For the suffix extrema $m_T(u)=\max_{[u,T]}\phi$ and
+$l_T(u)=\min_{[u,T]}\phi$,
+\begin{equation}\label{eq:envelope-bounds}
+ 0\le w_o(u)-m_T(u)\le\sqrt{2\eps(T-u)},\quad
+ 0\le l_T(u)-w_i(u)\le\sqrt{2\eps(T-u)} .
+\end{equation}
+The inward bound is \cite[(3.18)]{CJLZ} for $\eps=C^{-2}$.
+\end{lemma}
+\begin{proof}
+\textup{(i)} By its Poincaré index, every periodic orbit surrounds the
+unique equilibrium at the origin. On each vertical ray, all orbit
+crossings have the same orientation, so the winding number shows that a
+periodic orbit meets the positive vertical axis at a single point
+$(0,\beta)$. Since the full return map is $b_-^{-1}\circ b_+$, periodic
+orbits correspond bijectively to zeros of $\oscD=b_+-b_-$, and at a
+zero $\beta$ the return multiplier is
+$(b_-^{-1}\circ b_+)'(\beta)=b_+'(\beta)/b_-'(\beta)$. Moreover, two
+returning arcs together with the vertical axis bound a compact strip
+that traps all intermediate launches, ensuring that intermediate arcs
+also return transversely.
+
+\textup{(ii)} Differentiating \eqref{eq:half-system} with respect to the
+parameters yields the linear variational equation
+$(\delta u)_y=g\,\delta u+\partial_\mu P_\mu\,\delta\mu$, which we
+integrate from the upper boundary data $\delta u(\beta)=\beta\,\delta\beta$
+down to the lower hit $\delta u(b)=b\,\delta b$; this gives
+\eqref{eq:b-param}. For the comparison assertion, the difference
+$u_2-u_1$ satisfies the same linear equation with the divided difference
+of $P_2(\sqrt{2u})$ as coefficient, forcing term $P_2(r_1)-P_1(r_1)\ge0$,
+and zero data at the upper hit $\beta$. Backward integration from $\beta$
+therefore gives $u_2\le u_1$ on their common $y$-interval. If
+$b_2\le b_1$, then the entire first arc is traversed above $b_2$, and
+strict forcing on an open subinterval yields $u_2(b_1)<0$, which is
+impossible. Hence $b_2>b_1$.
+
+\textup{(iii)} In scaled coordinates we have $\eps u_w=\phi(u)-w$. As in
+\cite[(2.13)--(2.14)]{CJLZ}, at the turn $u=T$ where $u_w=0$, the
+turn condition gives $u_T(\phi(T),T)=1$. Integrating the variational
+equation $\eps(u_T)_w=\phi' u_T$ to either axis hit and differentiating
+the identity $u(w_{o,i}(0),T)=0$ with respect to $T$ yields
+\eqref{eq:turn-derivs}, with the indicated orientations. Finally, $w_o$
+is strictly decreasing on $[u,T]$ while $w_o>\phi$, and
+$w_o(T)=\phi(T)$, so $w_o(u)\ge m_T(u)\ge w_o(T)$. Writing $m=m_T(u)$,
+there is a first point in $[u,T]$ where $w_o=m$; we integrate
+$(w_o-m)^2$ from $u$ up to this first zero. Before contact, its
+derivative satisfies
+$\bigl((w_o-m)^2\bigr)'=-2\eps(w_o-m)/(w_o-\phi)\ge-2\eps$ because
+$\phi\le m$ on $[u,T]$, which yields the outward estimate in
+\eqref{eq:envelope-bounds}. Reversing both signs gives the inward
+estimate.
+\end{proof}
+
+\smallskip\phantomsection\label{rem:small-launch}
+\noindent\emph{Small-launch comparison.}
+Let $\beta>0$. If $|F(x)|\le |x|/100$ for $|x|\le2\beta$ and
+$F(x)-F(-x)<0$ for $0<x\le2\beta$, then $\oscD(\beta)<0$.
+Indeed, in the disk of polar radius $\rho\le2\beta$,
+$|\dot\rho|=|xF(x)|/\rho\le\rho/100$ and
+$|\dot\theta+1|=|yF(x)|/\rho^2\le1/100$ off the origin.
+Up to the next axis hit or exit from the disk, either half-arc takes at
+most $\pi/0.99$ units of time, so $\rho\le\beta e^{\pi/99}<2\beta$.
+Hence both halves return to the axis inside the disk, and
+Lemma~\ref{lem:variational}(ii) orders their lower hits.
+
+Varying an odd coefficient moves the two lower hits in opposite
+directions. The following lemma uses this monotonicity to convert sign
+brackets into hyperbolic limit cycles without enlarging the support.
+\begin{lemma}[Hyperbolicity on the same support]\label{lem:hyperbolicity}
+Let $F(0)=F'(0)=0$ and suppose $x^m$ has nonzero coefficient in $F$
+for some odd $m\ge3$. Suppose $\oscD$ has opposite strict signs at the endpoints of $N$
+disjoint compact intervals of transverse returns and $M$ distinct simple zeros
+outside them. Almost every sufficiently small change of the $x^m$
+coefficient gives at least $N+M$ distinct hyperbolic cycles,
+persisting on an open coefficient set.
+\end{lemma}
+\begin{proof}
+We perturb $F$ by writing $F_\mu=F+\mu x^m$, using the odd coefficient
+as a rotation parameter \cite[pp.~2163--2164]{DMD}. Transversality,
+the endpoint signs on the $N$ brackets, and the $M$ simple zeros in
+disjoint neighborhoods persist for all $|\mu|$ small enough to keep the
+coefficient of $x^m$ nonzero, while the perturbed primitive still
+vanishes to order at least two at zero. In \eqref{eq:b-param}, the
+coefficient derivative has forcing $\sigma r^m$, so
+$\partial_\mu\oscD>0$. By strict monotonicity in $\mu$ and the implicit
+function theorem, the zero set of $\oscD$ inside the union of the open
+bracket intervals is a smooth graph $\mu=\mathcal M(\beta)$ on an open
+subset of launches, with derivative
+$\mathcal M'=-\partial_\beta\oscD/\partial_\mu\oscD$. Following
+\cite[proof of Theorem~1.2]{CJLZ}, we apply Sard's theorem to choose a
+common regular value $\mu$ on the entire union; almost every small $\mu$
+qualifies. For such a parameter value, each bracket contains a simple
+zero of $\oscD$, at which the return multiplier differs from $1$ by
+$\oscD'/b_-'$. Thus we obtain at least $N+M$ distinct hyperbolic cycles,
+which persist under all sufficiently small variations of the
+coefficients on the support of $F$.
+\end{proof}
+
+\subsection{Inward graphs from infinity}
+For trinomials, Chen et al.\ prove convergence of the limiting lower
+hits and strict comparison between them
+\cite[(2.19), Lemmas~2.8--2.9 and Proposition~2.2]{CJLZ}. Because our
+later constructions add higher powers at separated scales, we need a
+generalization that allows the tail beyond a fixed compact range to vary.
+The next lemma establishes finiteness, convergence, and strict
+monotonicity of the limiting lower hits under a uniform power-law
+barrier, together with the existence, smoothness, and convergence of
+inward graphs prescribed by their heights at infinity.
+\begin{lemma}[Tail limits and incoming graphs]\label{lem:tail-inward}
+Let $P(r)=F(\sigma r)$ be $C^1$ on $[0,\infty)$ with $P(0)=P'(0)=0$,
+$P'(r)=O(r)$ at zero and $P(r)\ge c r^d$ for $r\ge K_0$, $c>0$, $d>2$.
+\textup{(i)} All positive launches return and
+$\ell=\lim_{\beta\to\infty}b(\beta)$ is finite and negative.
+
+\textup{(ii)} Suppose $P_n$ satisfy the same conditions at zero,
+$P_n\to P$ in $C^1$ on compacts, and
+$P_n(r)\ge c r^d$ for $K_0\le r\le R_n$, $R_n\to\infty$.
+At actual turns $t_n\le R_n$ with upper hits $\beta_n\to\infty$ the
+lower hits converge to $\ell$. Under the global barrier the limiting
+intercepts $\ell(P_n)$ also converge.
+
+\textup{(iii)} Adding $\lambda r^m$, $2\le m<d$, increases $\ell$
+strictly and continuously on intervals where the preceding return
+hypotheses hold. If both half-profiles have the stated tail bound
+with exponent $d$, the physical gap $\Delta(F)=\ell_+(F)-\ell_-(F)$
+increases strictly with the coefficient of any existing odd power $x^m$
+with $3\le m<d$.
+
+\textup{(iv)} For each $h\in\mathbb R$ there is a unique inward graph
+\begin{equation}\label{eq:inward-ode}
+ y_h'(r)=\frac{r}{P(r)-y_h(r)},\qquad y_h<P,\qquad y_h(\infty)=h .
+\end{equation}
+Its intercept $G(h)=y_h(0)$ increases to $\ell$ as $h\to\infty$,
+$G(h)-h\to0$ as $h\to-\infty$, and
+$G'(h)=\exp[-\int_0^\infty r(P-y_h)^{-2}\dd r]>0$.
+Under the global barrier in \textup{(ii)}, $G_n\to G$ uniformly on
+compact height intervals.
+\end{lemma}
+\begin{proof}
+\textup{(i)} Since $P(r)\ge c r^d$ for $r\ge K_0$, every trajectory
+from a positive launch must reach a finite turn. By uniqueness of
+solutions, the returning half-arcs are nested, so increasing the upper
+launch $\beta$ strictly lowers the intercept $b(\beta)$. To bound the
+intercepts from below, we choose $K\ge K_0$ large enough that the
+barrier $B(r)=cr^d/2$ satisfies $B'(r)>2r^{1-d}/c$ for all $r\ge K$.
+A solution of the inward equation starting sufficiently far below zero
+remains below $\min_{[0,K]}P-1$ up to $r=K$, because while it stays
+below that level on $[0,K]$ its slope is at most $r$. For $r\ge K$, it lies below $B(r)$ with slope smaller
+than $B'(r)$, so it cannot cross $B$ upward afterward. Its graph
+therefore stays below all turns and provides a uniform lower bound for
+the lower intercepts.
+
+\textup{(ii)} Fix $\alpha<\ell$ and set $\delta=\ell-\alpha$. By
+\eqref{eq:envelope-bounds}, the physical turn radii diverge as the
+launch $\beta\to\infty$. Since two solutions of the inward equation are
+ordered, the inward graph $y_1$ starting at $y_1(0)=\alpha$ stays at
+least $\delta$ below each returning leg $y_2$ on their common radial
+interval, because their absolute difference $D=|y_2-y_1|$ satisfies
+\begin{equation}\label{eq:contraction}
+ D'=\frac{rD}{(P-y_1)(P-y_2)} .
+\end{equation}
+In particular, $y_1'(r)\le r/\delta$, so $y_1(r)\le\alpha+r^2/(2\delta)$
+globally. At some sufficiently large fixed $K\ge K_0$, this bound lies
+below $B(K)$. By compact $C^1$ convergence and the barrier at $B$, the
+$P_n$-graph starting from $\alpha$ remains below $P_n$ up to $R_n$. On
+the other hand, \eqref{eq:envelope-bounds} gives $t_n\to\infty$ as
+$\beta_n\to\infty$. At the actual turn $t_n\le R_n$, the terminal
+ordinate $P_n(t_n)$ lies above the $P_n$-graph from $\alpha$, so
+$b_n>\alpha$. Conversely, any fixed returning arc of $P$ persists for
+$P_n$. For large $n$, the arc from $\beta_n$ surrounds this fixed arc
+and thus has $\limsup_{n\to\infty} b_n$ bounded above by its lower hit.
+Letting the fixed launch tend to infinity and $\alpha\uparrow\ell$, we
+obtain $b_n\to\ell$. Under a global barrier, we can take $R_n=\infty$
+and choose $\beta_n\to\infty$ with $|b_n-\ell(P_n)|<1/n$, so
+$\ell(P_n)\to\ell(P)$.
+
+\textup{(iii)} On any compact interval of $\lambda$, the profiles
+$P_\lambda=P+\lambda r^m$ satisfy a common tail bound
+$P_\lambda\ge(c/2)r^d$ since $m<d$. Whenever $\lambda_n\to\lambda$, local
+$C^1$ convergence and the global-barrier case of \textup{(ii)} yield
+$\ell(P_{\lambda_n})\to\ell(P_\lambda)$, proving continuity. For
+strict monotonicity, suppose $P_2>P_1$ off zero. Since $P_j'(r)/r$ is
+bounded near zero, the finite-arc comparison in the proof of
+Lemma~\ref{lem:variational}(ii) applies and gives $\ell_2\ge\ell_1$.
+If $\ell_2=\ell_1=\ell$, then on a short fixed radial interval $(0,r_0]$
+the two limiting inward legs would both solve \eqref{eq:inward-ode} from
+the same intercept $\ell$. Because $P_2>P_1$ on $(0,r_0]$, at equal
+ordinates $P_2$ gives the smaller slope, so the integrating factor for
+$y_2-y_1$ yields $y_2(r)<y_1(r)$ for small $r>0$. However, the
+finite-launch comparison $u_2\le u_1$ implies that the inward legs
+satisfy $y_2(r)\ge y_1(r)$ near the axis in the limit, a contradiction.
+Hence $\ell_2>\ell_1$. Applying this to both half-profiles yields the
+strict increase of $\Delta(F)=\ell_+(F)-\ell_-(F)$ with the coefficient
+of any existing odd power $x^m$, $3\le m<d$.
+
+\textup{(iv)} Start a cutoff solution at $y(K)=h$ with $K\ge K_0$ large.
+Integrating backward to the axis keeps $y\le h$ below the returning leg
+from $(K,P(K))$. Moreover, the drop from $K$ down to an earlier large
+cutoff $K_1$ is at most $\int_{K_1}^\infty r/(cr^d-h)\dd r=O(K_1^{2-d})$.
+Integrating \eqref{eq:contraction} backward shows that errors shrink as
+$r$ decreases toward zero, so the cutoff graphs converge on every
+compact radial interval to a solution $y_h$ of \eqref{eq:inward-ode},
+which remains bounded above by an earlier cutoff graph strictly below
+$P$. Uniqueness of $y_h$ also follows from \eqref{eq:contraction}, since
+any two solutions with the same limit $h$ at infinity must agree. Distinct
+terminal heights give strictly ordered graphs, and comparison with large
+turns yields $G(h)\le\ell$; since $y_h$ is strictly below a higher graph,
+$G(h)<\ell$. Conversely, by the quadratic bound established in
+\textup{(ii)}, every inward graph from $\alpha<\ell$ eventually lies
+below $B$, so its slope is integrable at infinity and it coincides with
+$y_h$ for some $h\in\mathbb R$; thus $\sup_h G(h)=\ell$. For
+$h<\min P-1$, we have
+$0\le h-G(h)\le\int_0^\infty r/(P-h)\dd r\to0$ as $h\to-\infty$.
+Differentiating the finite-cutoff solution with respect to $h$ gives the
+stated formula for $G'(h)$ in the limit by the uniform integrable tail,
+and successive differentiations on compact height intervals yield
+smoothness. Finally, combining the same cutoff estimate, compact
+continuous dependence, and backward contraction yields $G_n\to G$
+uniformly on compact height intervals under the global barrier in
+\textup{(ii)}.
+\end{proof}
+\input{tex/actions.tex}

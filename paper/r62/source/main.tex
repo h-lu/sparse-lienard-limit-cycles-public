@@ -1,0 +1,128 @@
+\input{tex/preamble.tex}
+\hypersetup{pdfauthor={Haibo Lu},pdftitle={Classical Lienard Systems with k Nonzero Terms and at Least 4k-17 Hyperbolic Limit Cycles},
+  pdfsubject={Positive minima, sparse polynomial primitives and finite return matching}}
+\title[At least $4k-17$ hyperbolic limit cycles]{Classical Li\'enard Systems with $k$ Nonzero Terms and at Least $4k-17$ Hyperbolic Limit Cycles}
+\author{Haibo Lu}
+\date{November 30, 2026}
+\thanks{Shanghai Institute of Technology. ORCID: \href{https://orcid.org/0009-0000-2717-5968}{0009-0000-2717-5968}.}
+\subjclass[2020]{34C07, 34C23, 34E15}
+\keywords{Classical Li\'enard system, sparse polynomial primitive, hyperbolic limit cycle, half-return map, slow divergence integral}
+
+\begin{document}
+\begin{abstract}
+Limit cycles in classical Li\'enard systems are usually studied in terms
+of the degree of the polynomial $F$. We ask instead how many limit cycles
+can be realized with a prescribed number of nonzero terms and no
+restriction on the degree. With $k$ nonzero terms in $F$, an existing
+construction gives at least $k-1$ limit cycles (Buzzi et al., 2021, \cite[\S5]{BCG}).
+We give a construction in which each additional block of four terms
+raises the guaranteed count by sixteen. For every $k\ge10$, this yields
+at least $4k-17$ hyperbolic limit cycles using exactly $k$ nonzero terms
+and no linear term. For the chosen exponents, the bound holds on a
+nonempty open set of coefficients.
+\end{abstract}
+\maketitle
+
+\section{Limit cycles at fixed term count}\label{sec:intro}
+Consider the classical Li\'enard system
+\begin{equation}\label{eq:lienard}
+ \dot x=y-F(x),\qquad \dot y=-x,\qquad
+ F(x)=\sum_{i=1}^k a_i x^{m_i},\quad 1\le m_1<\cdots<m_k,\quad a_i\ne0 ,
+\end{equation}
+where the coefficients are real and the exponents are integers.
+Here $F$ is the primitive of the damping function $f=F'$,
+normalized by $F(0)=0$.
+The usual question fixes the degree $n=m_k$. Lins Neto, de Melo and
+Pugh~\cite{LdMP} conjectured an upper bound of $\lfloor(n-1)/2\rfloor$
+cycles. Dumortier, Panazzolo and Roussarie~\cite{DPR} gave a counterexample
+at degree seven. De Maesschalck and Dumortier~\cite{DMD} then obtained
+at least $\lfloor(n-1)/2\rfloor+2$ cycles for every $n\ge6$, and
+De Maesschalck and Huzak~\cite[Theorem~1]{DMH} raised the lower bound to
+$n-2$ hyperbolic cycles. See~\cite{LZSurvey} for the development of the
+degree problem and~\cite{CanardCycles} for the slow-divergence method.
+
+Here we fix the number $k$ of nonzero terms and allow the exponents
+to vary. Write $H(k)$ and $\LieM(k)$ for the suprema of the numbers of
+simultaneous hyperbolic and isolated limit cycles, respectively, in
+\eqref{eq:lienard}. This is the classical Li\'enard version of the
+monomial-count problem for planar polynomial fields~\cite{GasullSantana};
+the restoring law in \eqref{eq:lienard} is fixed.
+
+First-order averaging about the linear center gives the baseline
+$H(k)\ge k-1$~\cite[\S5]{BCG}: their $k+2$ counts the two linear terms of
+the center as well as the $k$ terms in $F$. Cen, Chen, Tian and
+Zhao~\cite[Theorems~1.1--1.2 and Conjecture~1.6]{CCTZ} proved
+$\LieM(k)\ge k-1$, established equality for one and two terms, and
+conjectured equality for every $k$. For three terms, the order of the
+exponents already matters. Suppose $m_1\ge4$ is even, $m_2,m_3$ are
+odd and $a_3>0$. Chen, Lu, Wang and Zhang~\cite[Theorem~4]{CLWZ}
+proved that there is no cycle for $a_2>0$ and a unique hyperbolic
+cycle for $a_2<0$. In a different ordering, Chen, Jin, Li and
+Zhou~\cite[Theorem~1.2 and Corollary~1.2]{CJLZ} used powers $1,9,10$
+to obtain three hyperbolic limit cycles. This
+disproved the conjecture and left a construction question: how many
+cycles can one gain each time a fixed number of powers is added?
+
+The author's earlier degree-based construction uses a shallow well on
+one of the two profiles $r\mapsto F(\pm r)$, $r\ge0$, and a distant
+fold~\cite[Theorem~1.1]{LuDegree}. Choosing all $n$ coefficients
+nonzero in the open set at each degree $n\ge14$ gives
+$\liminf_{k\to\infty}H(k)/k\ge7/2$ for the term count. Here we build a
+valley in the even part of $F$ itself. It can be repeated at separated
+scales: each new valley costs four powers and adds sixteen to the
+guaranteed count.
+
+\begin{theorem}\label{thm:main}
+For every integer $k\ge10$, write $k=4L+6+j$ with $L\ge1$ an integer
+and $j\in\{0,1,2,3\}$. There exist a support $S_k\subset\{2,3,\ldots\}$
+of size $k$ and a nonempty open set $U_k\subset(\mathbb R\setminus\{0\})^k$
+such that every coefficient vector in $U_k$ on $S_k$ gives at least
+$16L+10+3j$ simultaneous hyperbolic limit cycles. In particular,
+\begin{equation}\label{eq:main-bound}
+ \LieM(k)\ge H(k)\ge4k-14-j\ge4k-17,\qquad
+ \liminf_{k\to\infty} H(k)/k\ge4 .
+\end{equation}
+\end{theorem}
+
+The seed, first valley, and closing fold use $3+4+3$ powers, so the
+construction starts at $k=10$. We begin in Section~\ref{sec:toolkit}
+with the half-return framework and slow-divergence actions, illustrated
+in Figure~\ref{fig:proof-routes} for the two halves of an orbit. In
+Section~\ref{sec:valleys}, four new powers generate three lists of
+alternating signs at a single valley, and in Section~\ref{sec:assembly}
+we repeat this construction farther out while preserving every earlier
+sign. Finally, in Section~\ref{subsec:fold-closure}, an outer fold
+placed beyond the last valley realizes all incoming signs at finite
+launches of a single system.
+
+\input{tex/half-returns.tex}
+\section{The signs contributed by one valley}\label{sec:valleys}
+Having established the half-return comparison and slow-divergence action
+formulas in Section~\ref{sec:toolkit}, we now construct the building
+blocks that generate alternating signs. The trinomial seed fixes a common
+reference height for the two halves. With that reference in place, we
+first determine which rising arcs contribute to each comparison on a
+prepared profile, and then choose four new powers to prescribe the signs
+along one valley.
+\subsection{The trinomial seed}\label{subsec:seed-main}
+\input{tex/balanced-seed.tex}
+\input{tex/valleys.tex}
+\input{tex/assembly.tex}
+\section{From incoming signs to limit cycles}\label{subsec:fold-closure}
+\input{tex/fold-input.tex}
+\input{tex/matched-turns.tex}
+\input{tex/deficit-ratio.tex}
+\input{tex/crest-estimate.tex}
+\input{tex/calibration.tex}
+\input{tex/matched-fold.tex}
+\input{tex/distant-fold.tex}
+\input{tex/conclusion.tex}
+\section*{Declaration of AI-assisted manuscript preparation}
+The author used OpenAI 6.2 Astra (via Codex) for candidate constructions,
+proof checks, reproducibility code and revision, and Google Gemini 4 Carbon
+for critique of the arguments, exposition and references. The author
+reviewed the material and takes full responsibility for the manuscript.
+
+\enlargethispage{2\baselineskip}
+\input{tex/bibliography.tex}
+\end{document}

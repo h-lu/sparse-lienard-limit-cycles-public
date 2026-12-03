@@ -1,0 +1,53 @@
+\begin{lemma}[Two gaps from the same upper hit]\label{lem:deficit-ratio}
+On a regular descent let $\mathfrak d(T)=X(T_b)-X(T)$ for one
+reference turn $T_b$ and earlier turns in $I=[T_1,T_2]$.
+Assume $|\phi'|\le M$ on $[0,T_b]$, $0<\nu_*\le\nu=-\phi'\le\nu^*$,
+$|\nu'|\le M_1$ on $[T_1,T_b]$, $T_b-T_2\ge b>0$, and $|I|\le L_0$.
+Suppose all upper hits lie in a fixed compact interval $K\subset(0,\infty)$.
+There is an $\eps_0>0$ such that, uniformly for $0<\eps\le\eps_0$ and $T,T_0\in I$,
+\begin{equation}\label{eq:deficit-ratio}
+ \log\frac{\mathfrak d(T)}{\mathfrak d(T_0)}
+ =-\eps^{-1}\int_{T_0}^T(\phi')^2\dd u+O(1).
+\end{equation}
+Both $\eps_0$ and the $O(1)$ bound depend only on $M,\nu_*,\nu^*,M_1,b,L_0$ and $K$.
+\end{lemma}
+\begin{proof}
+Let $\zeta=w_*-\phi$ be the vertical gap between the reference upper
+leg $w_*$ and the profile $\phi$, and set $c=1/[2(M+1)]$. In the
+backward distance $v=T_b-u$, the gap starts at $\zeta=0$ and satisfies
+$(\zeta^2)_v=2\eps+2\phi'\zeta\ge\eps$ whenever $\zeta\le c\eps$, since
+$2|\phi'|\zeta\le 2M c\eps\le\eps$. Consequently, once $c^2\eps<b$, we
+have $\zeta\ge c\eps$ throughout $[0,T_2]$. Conversely, on $[T_1,T_b]$
+where $-\phi'=\nu\ge\nu_*$, in backward distance $v=T_b-u$ the same
+equation gives $(\zeta^2)_v=2\eps-2\nu\zeta$, which satisfies
+$(\zeta^2)_v\le0$ whenever $\zeta\ge\eps/\nu_*$ (and $(\zeta^2)_v<0$ for
+$\zeta>\eps/\nu_*$); since $\zeta=0$ at $v=0$, we obtain
+$\zeta\le\eps/\nu_*$ on $[T_1,T_b]$. Hence $c\eps\le\zeta\le\eps/\nu_*$
+on $I=[T_1,T_2]$.
+
+Next, for $T\in I$, set $d_T=w_*-w_T>0$. Since both $w_*$ and $w_T$
+solve $w'=\eps/(\phi-w)$, subtracting the equations gives
+$d_T'=\eps d_T/[\zeta(\zeta-d_T)]>0$ on $[0,T)$, or equivalently
+$(\log d_T)'=\eps/\zeta^2+d_T'/\zeta$ on $[0,T)$. At $u=T$, we have
+$d_T(T)=w_*(T)-\phi(T)=\zeta(T)$. Since $\zeta\ge c\eps$ on $[0,T]$ and
+$d_T'>0$ on $[0,T)$, integrating $d_T'/\zeta$ over $[0,u]$ and letting
+$u\uparrow T$ gives at most $d_T(T)/(c\eps)=\zeta(T)/(c\eps)=O(1)$.
+Moreover, $\mathfrak d(T)/d_T(0)=(w_*(0)+w_T(0))/2\in K$, which is
+bounded away from $0$ and $\infty$. Integrating $(\log d_T)'$ over
+$[0,u]$ and letting $u\uparrow T$ therefore yields
+$\log\mathfrak d(T)=\log\eps-\int_0^T\eps/\zeta^2\dd u+O(1)$, where we
+also used $\log\zeta(T)=\log\eps+O(1)$ since $c\eps\le\zeta(T)\le\eps/\nu_*$.
+
+Subtracting this expansion at $T_0\in I$ eliminates $\log\eps$ and the
+common integral over $[0,\min(T,T_0)]$, leaving
+$\log\bigl(\mathfrak d(T)/\mathfrak d(T_0)\bigr)=-\int_{T_0}^T(\eps/\zeta^2)\dd u+O(1)$. On $I$, putting $s=\eps/\zeta$ gives
+$\zeta'=\nu-s$, and hence
+\[
+ \int_{T_0}^T(s^2-\nu^2)\dd u
+ =-\eps[\log\zeta]_{T_0}^T-[\nu\zeta]_{T_0}^T
+   +\int_{T_0}^T\zeta\dd\nu=O(\eps)
+\]
+by the bounds $c\eps\le\zeta\le\eps/\nu_*$ and
+$\operatorname{Var}_I\nu\le M_1 L_0$. Dividing by $\eps$ establishes
+\eqref{eq:deficit-ratio}.
+\end{proof}

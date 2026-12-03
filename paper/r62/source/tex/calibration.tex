@@ -1,0 +1,165 @@
+\subsection{Matching the two halves at a finite radius}
+With the transfer criterion and the crest comparison in place, we now
+show how to tune the seed parameter and two fold parameters at a large
+finite fold scale $R$ so that M1, M2, and M3 hold simultaneously, while
+preserving the uniform profile expansion and radial lower barrier needed
+to invoke Lemmas~\ref{lem:matched-turns} and~\ref{lem:common-crest}.
+
+Let $P_\lambda=P_*+\lambda x^{m_0}$ have leading terms $x^d+b_1x^{d-1}$,
+with $d\ge10$ even, $b_1>0$, and all other powers between $3$ and $d-2$.
+When $j$ is odd, we obtain this leading orientation by interchanging the
+two halves via $(x,y,t)\mapsto(-x,y,-t)$, as in
+Section~\ref{subsec:general-count}. Here $3\le m_0\le d-3$ is odd and
+$P_*$ has no $x^{m_0}$ term. On a compact interval $I$ avoiding zero,
+suppose that $\Delta(P_\lambda)$ has opposite strict endpoint signs and a
+unique interior zero $\lambda_0$.
+
+On a compact rectangle $B\subset\mathbb R^2$, we take an even polynomial
+$E_\theta=r^d+\widehat E_\theta$ and an odd polynomial
+$Q_\theta=r^{d-1}+\widehat Q_\theta$, where the added powers are fixed
+and strictly greater than $d$, with coefficients depending $C^1$-smoothly
+on $\theta\in B$. For $(\lambda,\theta)\in I\times B$, we define
+\[
+ F_R(x)=P_\lambda(x)+R^d\widehat E_\theta(x/R)
+                    +b_1R^{d-1}\widehat Q_\theta(x/R),\qquad
+ p_\sigma(r)=F_R(\sigma Rr)/R^d .
+\]
+We set $\alpha=b_1/R$, $\eps=R^{2-2d}$, and $u=r^2/2$. We fix a mark
+radius $0<a_*<1$, a physical shift $s\in\mathbb R$, and a scaled
+reference depth $S_*>0$. The following lemma uses the Poincar\'e--Miranda
+theorem on $I\times B$ to produce a simultaneous solution of M1--M3 and
+records the resulting uniform profile convergence and radial barrier.
+
+\begin{lemma}[Three simultaneous matches]\label{lem:calibrate}
+For every $\theta\in B$ suppose $E_\theta$ rises on $(0,1)$ and
+descends on $(1,r_{\max}]$ with nonvanishing derivative on both
+branches, $E_\theta''(1)<0$, and $E_\theta(r_{\max})<-S_*$. Let
+$g(\theta)$ be its descending zero, and write $\Tr_\theta=U_\theta-U_\theta(1)$
+for \eqref{eq:action-variation} with $E_\theta,Q_\theta$.
+Suppose each component of
+$\Phi(\theta)=(Q_\theta(1),\Tr_\theta(g(\theta)))$ has opposite strict
+signs on its corresponding pair of faces of $B$. Assume $\Phi$ has a
+unique zero $\theta_*$, interior with $D\Phi(\theta_*)$ invertible.
+
+Let $\beta_a$ be the physical upper hit of the right turn at $Ra_*$.
+On each descent let $X_{\sigma,*}$ be the value of $X=w_o(0)^2/2$ at
+the reference turn with scaled lower hit $-S_*$. For the turn $T_\sigma(h)$ near
+$g(\theta)^2/2$ at physical height $h$, put
+$\mathfrak d_\sigma(h)=X_{\sigma,*}-X_\sigma(T_\sigma(h))$.
+For every sufficiently large $R$, some $(\lambda_R,\theta_R)$ satisfies
+\[
+ \mathrm{(M1)}\ \oscD_R(\beta_a)=0,\qquad
+ \mathrm{(M2)}\ X_{+,*}=X_{-,*},\qquad
+ \mathrm{(M3)}\ \mathfrak d_+(0)=\mathfrak d_-(s).
+\]
+At any such common zero
+in the box, $\lambda_R\to\lambda_0$, $\theta_R=\theta_*+O(R^{-2})$ and
+$p_\sigma=E_{\theta_*}+\sigma\alpha Q_{\theta_*}+O(R^{-2})$ in $C^1$ in
+$u$ on $[0,r_{\max}^2/2]$ and in $C^2$ off the axis. The slopes have
+uniformly bounded variation. For each fixed $1<\gamma<g(\theta_*)$,
+$F_R(\pm x)\ge c_\gamma x^d$ on $[K_0,\gamma R]$ for some
+$c_\gamma,K_0>0$ independent of $R$.
+\end{lemma}
+
+\begin{proof}
+We divide the proof into four steps: first we establish uniform
+coefficient bounds and the radial lower barrier, next we locate the
+reference turn and state the uniform residual expansion
+\eqref{eq:miranda-box}, then we derive the asymptotics of the three
+residuals, and finally we invoke Poincar\'e--Miranda and deduce the
+parameter convergence rates.
+
+\medskip
+\noindent\textbf{Step 1: Uniform coefficient bounds and radial lower barrier.}
+Throughout $I\times B$, we decompose the scaled profile as
+$p_\sigma=\widetilde E_R+\sigma\alpha\widetilde Q_R$. Since the lower
+even powers in $P_\lambda$ have degree at most $d-2$ and the lower odd
+powers have degree at most $d-3$, the differences
+$\widetilde E_R-E_\theta$ and $\widetilde Q_R-Q_\theta$ have
+coefficients of order $O(R^{-2})$. Each power $(2u)^{p/2}$ with
+$p\ge3$ has an integrable second derivative on bounded intervals, which
+yields the uniform slope-variation bound in $u$ together with $O(R^{-2})$
+bounds in $C^1$ in $u$ and in every fixed derivative on compact radial
+intervals away from zero. On any compact subset $B'\subset B$ and any
+$0<r_1<\min_{B'}g$, the quotient $E_\theta(r)/r^d$ has a positive
+minimum on $[0,r_1]$ (its value at $r=0$ being $1$). For $1\le x\le r_1R$,
+we have $F_R(\pm x)=R^d E_\theta(x/R)+O(x^{d-1})$ because
+$Q_\theta(r)/r^{d-1}$ is bounded on $[0,r_1]$; this provides a uniform
+lower barrier $F_R(\pm x)\ge c x^d$ for $K_0\le x\le r_1R$ and some
+$c,K_0>0$.
+
+\medskip
+\noindent\textbf{Step 2: Locating the reference turn and residual expansion.}
+To locate the reference turn $\widehat T_\sigma$ for each
+$(\lambda,\theta)\in I\times B$, note that near the regular descending
+inverse of $-S_*$ the terminal level is the minimum on the excursion.
+The inward envelope bound \eqref{eq:envelope-bounds} brackets the
+reference turn on this descent, and $Y_\sigma'>0$ yields uniqueness; its
+turning level is $-S_*+O(\sqrt\eps)$. For bounded physical height $h$,
+the earlier turn $T_\sigma(h)$ at scaled level $h/R^d$ tends in scaled
+radius to $g(\theta)$, uniformly separated from $\widehat T_\sigma$.
+Consequently, $\mathfrak d_\sigma(h)>0$, and we claim that the
+residuals for M1, M2, and M3 satisfy uniformly on $I\times B$
+\begin{equation}\label{eq:miranda-box}
+ \mathcal R_R=\left(\oscD_R(\beta_a),\,
+ \frac{\sqrt{2X_{+,*}}-\sqrt{2X_{-,*}}}{2\alpha},\,
+ -\frac{\eps}{2\alpha}\log\frac{\mathfrak d_+(0)}{\mathfrak d_-(s)}\right)
+ =\bigl(\Delta(P_\lambda)+o(1),\,\Phi(\theta)+O(R^{-2})\bigr).
+\end{equation}
+
+\medskip
+\noindent\textbf{Step 3: Asymptotics of the three residual components.}
+For the first component of \eqref{eq:miranda-box}, we choose
+$0<t_1<a_*<t_0<1$. Since the limiting upper levels at $t_1$ and $t_0$ are
+uniformly separated from $E_\theta(a_*)$, the minus partner of $\beta_a$
+must turn between $Rt_1$ and $Rt_0$ for all large $R$. Applying Step~1
+with $B'=B$ and $r_1=t_0$ gives a uniform barrier up to $t_0 R\to\infty$.
+Along any convergent sequence of parameters in $I\times B$, we have
+$F_R\to P_{\lambda'}$ in $C^1_{\rm loc}$ and $\beta_a\to\infty$; hence
+Lemma~\ref{lem:tail-inward}(ii) at the actual turns shows that
+$\oscD_R(\beta_a)-\Delta(P_\lambda)\to0$, and compactness of $I\times B$
+makes the convergence uniform.
+
+For the second and third components, write $H(p)$ for the crest height
+of a profile $p$ near $E_\theta$, and
+$\mathcal A(p,k)=\int_{r_{\rm crest}(p)}^{z_p(k)}p'(r)^2\dd r/r$ for the
+upper action to the descending inverse $z_p(k)$ near level $k=0$. By
+simple criticality at the crest and regular inversion near zero, both
+$H$ and $\mathcal A(\cdot,0)$ have bounded derivatives through order
+three in the polynomial coefficients near this compact family. For
+$J=H$ or $J=\mathcal A(\cdot,0)$, taking the central difference about
+$\widetilde E_R$ gives
+\[
+ [J(p_+)-J(p_-)]/(2\alpha)=DJ(E_\theta)[Q_\theta]+O(R^{-2}+\alpha^2).
+\]
+By \eqref{eq:moving-end}, the derivatives $DH(E_\theta)[Q_\theta]$ and
+$D\mathcal A(\cdot,0)(E_\theta)[Q_\theta]$ are precisely the two
+components $Q_\theta(1)$ and $\Tr_\theta(g(\theta))$ of $\Phi(\theta)$.
+On the initial interval, the profile heights remain uniformly below the
+crest, which therefore stays the global maximum up to the reference turn
+by regularity off the axis. The upper envelope bound
+\eqref{eq:envelope-bounds} gives $\sqrt{2X_{\sigma,*}}=H(p_\sigma)+O(\sqrt\eps)$.
+From $T_\sigma(h)$ to the reference turn $\widehat T_\sigma$, the upper
+action increases along the regular descent, so the minimum in
+\eqref{eq:compact-upper} is attained at $T_\sigma(h)$. Thus
+$-\eps\log\mathfrak d_\sigma(h)=\mathcal A(p_\sigma,h/R^d)+O(e_\eps)$.
+Shifting the minus level from $s/R^d$ to $0$ changes $\mathcal A$ by
+$O(R^{-d})$, and since $(e_\eps+R^{-d})/\alpha=O(R^{2-d})\subset O(R^{-2})$,
+this proves \eqref{eq:miranda-box}.
+
+\medskip
+\noindent\textbf{Step 4: Existence of a common zero and convergence rates.}
+By transversality, $X_-'>0$, $Y_\sigma'>0$, and regular descent, the map
+$\mathcal R_R$ is continuous on the closed box $I\times B$. For all
+sufficiently large $R$, the strict opposite face signs of
+$(\Delta(P_\lambda),\Phi(\theta))$ persist for $\mathcal R_R$, so the
+Poincar\'e--Miranda theorem yields a common zero $(\lambda_R,\theta_R)$
+satisfying M1, M2, and M3. By compactness of $I\times B$ and uniqueness
+of $(\lambda_0,\theta_*)$, we obtain $(\lambda_R,\theta_R)\to(\lambda_0,\theta_*)$.
+Furthermore, \eqref{eq:miranda-box} gives $\Phi(\theta_R)=O(R^{-2})$;
+since $D\Phi(\theta_*)$ is invertible, local inversion yields
+$\theta_R=\theta_*+O(R^{-2})$, which combines with Step~1 to give the
+stated expansion for $p_\sigma$. For the final barrier assertion, we
+apply Step~1 with $r_1=\gamma$ on a compact neighborhood $B'$ of
+$\theta_*$ satisfying $\min_{B'}g>\gamma$.
+\end{proof}
