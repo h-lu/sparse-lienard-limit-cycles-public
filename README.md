@@ -4,7 +4,7 @@
 
 A preprint and Lean 4 formalization on **sparse Lienard systems**: how many hyperbolic limit cycles can a classical Liénard system have when the number of nonzero polynomial terms is fixed, but the degree is unrestricted?
 
-[**Download the preprint (PDF)**](https://github.com/h-lu/sparse-lienard-limit-cycles-public/releases/download/v1.0.2/Sparse-Lienard-R62-Final.pdf) · [LaTeX source](paper/r62/source/) · [Lean 4 proof](formalization/) · [Version v1.0.2](https://github.com/h-lu/sparse-lienard-limit-cycles-public/releases/tag/v1.0.2)
+[**Download the preprint (PDF)**](Sparse-Lienard-Final.pdf) · [LaTeX source](source/) · [Lean 4 proof](formalization/) · [Zenodo v1.0.2](https://doi.org/10.5281/zenodo.24802971)
 
 ## Main theorem
 
@@ -22,20 +22,20 @@ The construction adds four powers at a time to form a new positive valley in $F$
 
 | If you want to… | Start here |
 | --- | --- |
-| Read or cite the preprint | [Version v1.0.2, with PDF and source](https://github.com/h-lu/sparse-lienard-limit-cycles-public/releases/tag/v1.0.2) |
-| Build the paper | [LaTeX build instructions](paper/r62/source/README.md) |
+| Read or cite the preprint | [Zenodo preprint and DOI](https://doi.org/10.5281/zenodo.24802971) |
+| Build the paper | [LaTeX build instructions](source/README.md) |
 | Find the Lean statement | [Theorem-to-code map](formalization/README.md) and [general all-$k$ theorem](formalization/SparseLienard/R48Valley/GeneralTheorem.lean) |
 | Verify locally | Run `bash formalization/check.sh` from the repository root; see the [Lean audit instructions](formalization/README.md#replay). |
 | Verify on GitHub | Open [Actions → Lean proofs](https://github.com/h-lu/sparse-lienard-limit-cycles-public/actions/workflows/lean.yml) and select **Run workflow**. |
 
 [![Lean proofs (latest manual run on main)](https://github.com/h-lu/sparse-lienard-limit-cycles-public/actions/workflows/lean.yml/badge.svg?branch=main&event=workflow_dispatch)](https://github.com/h-lu/sparse-lienard-limit-cycles-public/actions/workflows/lean.yml?query=branch%3Amain+event%3Aworkflow_dispatch)
 
-Lean verifies the general theorem about actual hyperbolic periodic orbits, including the sharper count. GitHub verification is manual only. To check the integrity of the preprint and source, run `(cd paper/r62 && sha256sum -c SHA256SUMS)`.
+Lean verifies the general theorem about actual hyperbolic periodic orbits, including the sharper count. GitHub verification is manual only. To check the integrity of the preprint and source, run `sha256sum -c SHA256SUMS`.
 
 **Suggested citation:** Haibo Lu (2026), *Classical Liénard Systems with k Nonzero Terms and at Least 4k − 17 Hyperbolic Limit Cycles*, preprint, [v1.0.2](https://github.com/h-lu/sparse-lienard-limit-cycles-public/releases/tag/v1.0.2).
 
-## License and earlier versions
+## License
 
-The original Lean sources and CI workflow are under the [Apache License 2.0](formalization/LICENSE). Dependencies retain their own licenses; see [third-party attribution](formalization/vendor/PROVENANCE.md). The code license does not extend to the manuscripts. Earlier material is archived under [R48](paper/r48/) and [v1.0.1](https://github.com/h-lu/sparse-lienard-limit-cycles-public/tree/v1.0.1).
+The original Lean sources and CI workflow are under the [Apache License 2.0](formalization/LICENSE). Dependencies retain their own licenses; see [third-party attribution](formalization/vendor/PROVENANCE.md). The code license does not extend to the manuscript.
 
 **Keywords:** classical Lienard system; sparse polynomial; planar polynomial vector field; hyperbolic limit cycles; half-return map; slow divergence integral; Lean 4 formalization.
