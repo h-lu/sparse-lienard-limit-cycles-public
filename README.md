@@ -1,5 +1,9 @@
 # Classical Liénard Systems with k Nonzero Terms and at Least 4k − 17 Hyperbolic Limit Cycles
 
+[![Lean proofs (latest manual run on main)](https://github.com/h-lu/sparse-lienard-limit-cycles-public/actions/workflows/lean.yml/badge.svg?branch=main&event=workflow_dispatch)](https://github.com/h-lu/sparse-lienard-limit-cycles-public/actions/workflows/lean.yml?query=branch%3Amain+event%3Aworkflow_dispatch)
+
+**Formalization scope:** Theorem 1.1, the general sparse Liénard lower bound for actual hyperbolic periodic orbits, passed the historical exact proof-only preflight; the main branch manual CI is separate. [official run](https://github.com/h-lu/sparse-lienard-limit-cycles-public/actions/runs/51924548397).
+
 **Haibo Lu** · Shanghai Institute of Technology · [ORCID](https://orcid.org/0000-0000-2717-5968)
 
 A preprint and Lean 4 formalization on **sparse Lienard systems**: how many hyperbolic limit cycles can a classical Liénard system have when the number of nonzero polynomial terms is fixed, but the degree is unrestricted?
@@ -28,7 +32,7 @@ The construction adds four powers at a time to form a new positive valley in $F$
 | Verify locally | Run `bash formalization/check.sh` from the repository root; see the [Lean audit instructions](formalization/README.md#replay). |
 | Verify on GitHub | Open [Actions → Lean proofs](https://github.com/h-lu/sparse-lienard-limit-cycles-public/actions/workflows/lean.yml) and select **Run workflow**. |
 
-[![Lean proofs (latest manual run on main)](https://github.com/h-lu/sparse-lienard-limit-cycles-public/actions/workflows/lean.yml/badge.svg?branch=main&event=workflow_dispatch)](https://github.com/h-lu/sparse-lienard-limit-cycles-public/actions/workflows/lean.yml?query=branch%3Amain+event%3Aworkflow_dispatch)
+
 
 Lean verifies the general theorem about actual hyperbolic periodic orbits, including the sharper count. GitHub verification is manual only. To check the integrity of the preprint and source, run `sha256sum -c SHA256SUMS`.
 
